@@ -1,0 +1,4255 @@
+{
+  "layer": "app-structure",
+  "title": "App Structure JSON",
+  "description": "Reference documentation for SmartOrg app-layer widgets and fields.",
+  "sourceFile": "relavent-data/app-structure-docs.json",
+  "stats": {
+    "widgetCount": 36,
+    "fieldCount": 247,
+    "fieldTypes": [
+      [
+        "string",
+        170
+      ],
+      [
+        "array",
+        27
+      ],
+      [
+        "integer",
+        21
+      ],
+      [
+        "boolean",
+        21
+      ],
+      [
+        "object",
+        4
+      ],
+      [
+        "number",
+        4
+      ]
+    ],
+    "statusCounts": [
+      [
+        "stable",
+        247
+      ]
+    ],
+    "commandFamilies": [
+      [
+        "IMAGE",
+        9
+      ],
+      [
+        "INPUT_SCREEN",
+        8
+      ],
+      [
+        "TABLE",
+        5
+      ],
+      [
+        "METALOG_DISPLAY",
+        3
+      ],
+      [
+        "TEXT",
+        2
+      ],
+      [
+        "DESCRIPTION",
+        1
+      ],
+      [
+        "GUIDANCE",
+        1
+      ],
+      [
+        "ProjectCategoryAssignment",
+        1
+      ],
+      [
+        "TABLE_INPUT",
+        1
+      ],
+      [
+        "TORNADODIST",
+        1
+      ]
+    ],
+    "clusters": [
+      [
+        "Development Plan",
+        8
+      ],
+      [
+        "Commercial Impact",
+        7
+      ],
+      [
+        "Analysis",
+        6
+      ],
+      [
+        "Testing",
+        4
+      ],
+      [
+        "Classification",
+        4
+      ],
+      [
+        "General",
+        3
+      ],
+      [
+        "Financial Tables & Reports",
+        3
+      ],
+      [
+        "Documentation Examples",
+        1
+      ]
+    ],
+    "visibleCount": 32
+  },
+  "widgets": [
+    {
+      "id": "widget:app-structure:Description",
+      "name": "Project Description",
+      "identifier": "Description",
+      "description": "Rendered to users as 'Project Description'. Uses the `DESCRIPTION` command.",
+      "layer": "app-structure",
+      "fields": [],
+      "command": "DESCRIPTION",
+      "cluster": null,
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:LillyDescriptions",
+      "name": "Text Widget w/ Multiple Boxes",
+      "identifier": "LillyDescriptions",
+      "description": "Rendered to users as 'Text Widget w/ Multiple Boxes'. Uses the `TEXT` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "Boxes",
+          "path": "Parameters.Boxes",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Rows",
+          "path": "Parameters.Boxes[0].Rows",
+          "type": "integer",
+          "required": false,
+          "default": 15,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[0].Rows`.",
+          "example": 15,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "key",
+          "path": "Parameters.Boxes[0].key",
+          "type": "string",
+          "required": false,
+          "default": "strategyDescription",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[0].key`.",
+          "example": "strategyDescription",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Title",
+          "path": "Parameters.Boxes[0].Title",
+          "type": "string",
+          "required": false,
+          "default": "Strategy Description",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[0].Title`.",
+          "example": "Strategy Description",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Description",
+          "path": "Parameters.Boxes[0].Description",
+          "type": "string",
+          "required": false,
+          "default": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source.",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[0].Description`.",
+          "example": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source.",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Placeholder",
+          "path": "Parameters.Boxes[0].Placeholder",
+          "type": "string",
+          "required": false,
+          "default": "Please enter strategy description here...",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[0].Placeholder`.",
+          "example": "Please enter strategy description here...",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Rows",
+          "path": "Parameters.Boxes[1].Rows",
+          "type": "integer",
+          "required": false,
+          "default": 15,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[1].Rows`.",
+          "example": 15,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "key",
+          "path": "Parameters.Boxes[1].key",
+          "type": "string",
+          "required": false,
+          "default": "projectDescription",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[1].key`.",
+          "example": "projectDescription",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Title",
+          "path": "Parameters.Boxes[1].Title",
+          "type": "string",
+          "required": false,
+          "default": "Project Description",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[1].Title`.",
+          "example": "Project Description",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Placeholder",
+          "path": "Parameters.Boxes[1].Placeholder",
+          "type": "string",
+          "required": false,
+          "default": "hellooooo",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[1].Placeholder`.",
+          "example": "hellooooo",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Description",
+          "path": "Parameters.Boxes[1].Description",
+          "type": "string",
+          "required": false,
+          "default": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source.",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[1].Description`.",
+          "example": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source.",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Rows",
+          "path": "Parameters.Boxes[2].Rows",
+          "type": "integer",
+          "required": false,
+          "default": 15,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[2].Rows`.",
+          "example": 15,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "key",
+          "path": "Parameters.Boxes[2].key",
+          "type": "string",
+          "required": false,
+          "default": "productDescription",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[2].key`.",
+          "example": "productDescription",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Title",
+          "path": "Parameters.Boxes[2].Title",
+          "type": "string",
+          "required": false,
+          "default": "Product Description",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[2].Title`.",
+          "example": "Product Description",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Placeholder",
+          "path": "Parameters.Boxes[2].Placeholder",
+          "type": "string",
+          "required": false,
+          "default": "123 Please enter Product description here...",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[2].Placeholder`.",
+          "example": "123 Please enter Product description here...",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Rows",
+          "path": "Parameters.Boxes[3].Rows",
+          "type": "integer",
+          "required": false,
+          "default": 15,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[3].Rows`.",
+          "example": 15,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "key",
+          "path": "Parameters.Boxes[3].key",
+          "type": "string",
+          "required": false,
+          "default": "alpha",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[3].key`.",
+          "example": "alpha",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Title",
+          "path": "Parameters.Boxes[3].Title",
+          "type": "string",
+          "required": false,
+          "default": "betaa",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[3].Title`.",
+          "example": "betaa",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Placeholder",
+          "path": "Parameters.Boxes[3].Placeholder",
+          "type": "string",
+          "required": false,
+          "default": "gama",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[3].Placeholder`.",
+          "example": "gama",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Description",
+          "path": "Parameters.Boxes[3].Description",
+          "type": "string",
+          "required": false,
+          "default": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source.",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[3].Description`.",
+          "example": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source.",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Rows",
+          "path": "Parameters.Boxes[4].Rows",
+          "type": "integer",
+          "required": false,
+          "default": 15,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[4].Rows`.",
+          "example": 15,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "key",
+          "path": "Parameters.Boxes[4].key",
+          "type": "string",
+          "required": false,
+          "default": "testing",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[4].key`.",
+          "example": "testing",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Title",
+          "path": "Parameters.Boxes[4].Title",
+          "type": "string",
+          "required": false,
+          "default": "testing title",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[4].Title`.",
+          "example": "testing title",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Placeholder",
+          "path": "Parameters.Boxes[4].Placeholder",
+          "type": "string",
+          "required": false,
+          "default": "GAMA",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[4].Placeholder`.",
+          "example": "GAMA",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Description",
+          "path": "Parameters.Boxes[4].Description",
+          "type": "string",
+          "required": false,
+          "default": "try to test",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[4].Description`.",
+          "example": "try to test",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Rows",
+          "path": "Parameters.Boxes[5].Rows",
+          "type": "integer",
+          "required": false,
+          "default": 15,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[5].Rows`.",
+          "example": 15,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "key",
+          "path": "Parameters.Boxes[5].key",
+          "type": "string",
+          "required": false,
+          "default": "test2",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[5].key`.",
+          "example": "test2",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Title",
+          "path": "Parameters.Boxes[5].Title",
+          "type": "string",
+          "required": false,
+          "default": "true",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[5].Title`.",
+          "example": "true",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Placeholder",
+          "path": "Parameters.Boxes[5].Placeholder",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[5].Placeholder`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Description",
+          "path": "Parameters.Boxes[5].Description",
+          "type": "string",
+          "required": false,
+          "default": "this is the testing description",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[5].Description`.",
+          "example": "this is the testing description",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "TEXT",
+      "cluster": null,
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:AbstractGuidance",
+      "name": "Command: Guidance",
+      "identifier": "AbstractGuidance",
+      "description": "Rendered to users as 'Command: Guidance'. Appears in the Testing cluster. Uses the `GUIDANCE` command.",
+      "layer": "app-structure",
+      "fields": [],
+      "command": "GUIDANCE",
+      "cluster": "Testing",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:Abstract",
+      "name": "Command: TEXT",
+      "identifier": "Abstract",
+      "description": "Rendered to users as 'Command: TEXT'. Appears in the Testing cluster. Uses the `TEXT` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "Boxes",
+          "path": "Parameters.Boxes",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Rows",
+          "path": "Parameters.Boxes[0].Rows",
+          "type": "integer",
+          "required": false,
+          "default": 10,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[0].Rows`.",
+          "example": 10,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "key",
+          "path": "Parameters.Boxes[0].key",
+          "type": "string",
+          "required": false,
+          "default": "activeIngredient",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[0].key`.",
+          "example": "activeIngredient",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Title",
+          "path": "Parameters.Boxes[0].Title",
+          "type": "string",
+          "required": false,
+          "default": "Active Ingredient",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[0].Title`.",
+          "example": "Active Ingredient",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Rows",
+          "path": "Parameters.Boxes[1].Rows",
+          "type": "integer",
+          "required": false,
+          "default": 10,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[1].Rows`.",
+          "example": 10,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "key",
+          "path": "Parameters.Boxes[1].key",
+          "type": "string",
+          "required": false,
+          "default": "mechanism",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[1].key`.",
+          "example": "mechanism",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Title",
+          "path": "Parameters.Boxes[1].Title",
+          "type": "string",
+          "required": false,
+          "default": "Mechanism of Action",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[1].Title`.",
+          "example": "Mechanism of Action",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Rows",
+          "path": "Parameters.Boxes[2].Rows",
+          "type": "integer",
+          "required": false,
+          "default": 10,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[2].Rows`.",
+          "example": 10,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "key",
+          "path": "Parameters.Boxes[2].key",
+          "type": "string",
+          "required": false,
+          "default": "indication",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[2].key`.",
+          "example": "indication",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Title",
+          "path": "Parameters.Boxes[2].Title",
+          "type": "string",
+          "required": false,
+          "default": "Indication",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Boxes[2].Title`.",
+          "example": "Indication",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "TEXT",
+      "cluster": "Testing",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:INPUTS",
+      "name": "INPUTS",
+      "identifier": "INPUTS",
+      "description": "Rendered to users as 'INPUTS'. Appears in the Testing cluster. Uses the `INPUT_SCREEN` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "InputKeys",
+          "path": "Parameters.InputKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Description",
+          "path": "Parameters.InputKeys[4].Description",
+          "type": "string",
+          "required": false,
+          "default": "Unit of Sale",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[4].Description`.",
+          "example": "Unit of Sale",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Key",
+          "path": "Parameters.InputKeys[4].Key",
+          "type": "string",
+          "required": false,
+          "default": "unitchoice",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[4].Key`.",
+          "example": "unitchoice",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Precision",
+          "path": "Parameters.InputKeys[4].Precision",
+          "type": "integer",
+          "required": false,
+          "default": 0,
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[4].Precision`.",
+          "example": 0,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Units",
+          "path": "Parameters.InputKeys[4].Units",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[4].Units`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Formula",
+          "path": "Parameters.InputKeys[4].Formula",
+          "type": "string",
+          "required": false,
+          "default": "unitOfSale",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[4].Formula`.",
+          "example": "unitOfSale",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OperateOnKeys",
+          "path": "Parameters.InputKeys[4].OperateOnKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "unitOfSale",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.InputKeys[4].OperateOnKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.InputKeys[4].Type",
+          "type": "string",
+          "required": false,
+          "default": "LIVE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[4].Type`.",
+          "example": "LIVE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Display",
+          "path": "Parameters.InputKeys[4].Display",
+          "type": "string",
+          "required": false,
+          "default": "Unit of Sale (UOS)",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[4].Display`.",
+          "example": "Unit of Sale (UOS)",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.InputKeys[5].Type",
+          "type": "string",
+          "required": false,
+          "default": "SAVE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].Type`.",
+          "example": "SAVE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Description",
+          "path": "Parameters.InputKeys[5].Description",
+          "type": "string",
+          "required": false,
+          "default": "Unit of sale",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].Description`.",
+          "example": "Unit of sale",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Constraint",
+          "path": "Parameters.InputKeys[5].Constraint",
+          "type": "string",
+          "required": false,
+          "default": "text",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].Constraint`.",
+          "example": "text",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Key",
+          "path": "Parameters.InputKeys[5].Key",
+          "type": "string",
+          "required": false,
+          "default": "unitOfSale",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].Key`.",
+          "example": "unitOfSale",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Database",
+          "path": "Parameters.InputKeys[5].Database",
+          "type": "string",
+          "required": false,
+          "default": "PC Code",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].Database`.",
+          "example": "PC Code",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Display",
+          "path": "Parameters.InputKeys[5].Display",
+          "type": "string",
+          "required": false,
+          "default": "Unit of sale",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].Display`.",
+          "example": "Unit of sale",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "SaveIf",
+          "path": "Parameters.InputKeys[5].SaveIf",
+          "type": "string",
+          "required": false,
+          "default": "pCCode",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].SaveIf`.",
+          "example": "pCCode",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ReferenceColHeader",
+          "path": "Parameters.InputKeys[5].ReferenceColHeader",
+          "type": "string",
+          "required": false,
+          "default": "PCCode",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].ReferenceColHeader`.",
+          "example": "PCCode",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "RequiredColHeader",
+          "path": "Parameters.InputKeys[5].RequiredColHeader",
+          "type": "string",
+          "required": false,
+          "default": "UnitOfSale",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].RequiredColHeader`.",
+          "example": "UnitOfSale",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "showRange",
+          "path": "Parameters.showRange",
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "allowedValues": [
+            {
+              "value": true,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": false,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Controls whether the widget displays range guidance to the user.",
+          "example": false,
+          "notes": "Canonical Labs documentation example for INPUT_SCREEN.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "INPUT_SCREEN",
+      "cluster": "Testing",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": [
+        "localCurrency",
+        "methodoindex",
+        "modelindex",
+        "pCCode"
+      ]
+    },
+    {
+      "id": "widget:app-structure:INPUTS:UOSVolume",
+      "name": "INPUTS: UOS Volume",
+      "identifier": "INPUTS:UOSVolume",
+      "description": "Rendered to users as 'INPUTS: UOS Volume'. Appears in the Testing cluster. Uses the `INPUT_SCREEN` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "InputKeys",
+          "path": "Parameters.InputKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Description",
+          "path": "Parameters.InputKeys[1].Description",
+          "type": "string",
+          "required": false,
+          "default": "Unit of Sale",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[1].Description`.",
+          "example": "Unit of Sale",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Key",
+          "path": "Parameters.InputKeys[1].Key",
+          "type": "string",
+          "required": false,
+          "default": "unitchoice",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[1].Key`.",
+          "example": "unitchoice",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Precision",
+          "path": "Parameters.InputKeys[1].Precision",
+          "type": "integer",
+          "required": false,
+          "default": 0,
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[1].Precision`.",
+          "example": 0,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Units",
+          "path": "Parameters.InputKeys[1].Units",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[1].Units`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Formula",
+          "path": "Parameters.InputKeys[1].Formula",
+          "type": "string",
+          "required": false,
+          "default": "unitOfSale",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[1].Formula`.",
+          "example": "unitOfSale",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OperateOnKeys",
+          "path": "Parameters.InputKeys[1].OperateOnKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "unitOfSale",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.InputKeys[1].OperateOnKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.InputKeys[1].Type",
+          "type": "string",
+          "required": false,
+          "default": "LIVE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[1].Type`.",
+          "example": "LIVE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Display",
+          "path": "Parameters.InputKeys[1].Display",
+          "type": "string",
+          "required": false,
+          "default": "Unit of Sale (UOS)",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[1].Display`.",
+          "example": "Unit of Sale (UOS)",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Description",
+          "path": "Parameters.InputKeys[5].Description",
+          "type": "string",
+          "required": false,
+          "default": "This is Base Case Market Treated Area * Rate per ha * Treated Area Market Share for the Share Method",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].Description`.",
+          "example": "This is Base Case Market Treated Area * Rate per ha * Treated Area Market Share for the Share Method",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Precision",
+          "path": "Parameters.InputKeys[5].Precision",
+          "type": "integer",
+          "required": false,
+          "default": 2,
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].Precision`.",
+          "example": 2,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Key",
+          "path": "Parameters.InputKeys[5].Key",
+          "type": "string",
+          "required": false,
+          "default": "tampen",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].Key`.",
+          "example": "tampen",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Units",
+          "path": "Parameters.InputKeys[5].Units",
+          "type": "string",
+          "required": false,
+          "default": "thousand UOS",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].Units`.",
+          "example": "thousand UOS",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Formula",
+          "path": "Parameters.InputKeys[5].Formula",
+          "type": "string",
+          "required": false,
+          "default": "tamQA*penetration*peakMarketShare",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].Formula`.",
+          "example": "tamQA*penetration*peakMarketShare",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OperateOnKeys",
+          "path": "Parameters.InputKeys[5].OperateOnKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "tamQA",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "penetration",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "peakMarketShare",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.InputKeys[5].OperateOnKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.InputKeys[5].Type",
+          "type": "string",
+          "required": false,
+          "default": "LIVE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].Type`.",
+          "example": "LIVE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Display",
+          "path": "Parameters.InputKeys[5].Display",
+          "type": "string",
+          "required": false,
+          "default": "Calculated Volume (Share Method)",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[5].Display`.",
+          "example": "Calculated Volume (Share Method)",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Description",
+          "path": "Parameters.InputKeys[6].Description",
+          "type": "string",
+          "required": false,
+          "default": "Choice of evaluation method",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[6].Description`.",
+          "example": "Choice of evaluation method",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Key",
+          "path": "Parameters.InputKeys[6].Key",
+          "type": "string",
+          "required": false,
+          "default": "evalchoice",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[6].Key`.",
+          "example": "evalchoice",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Precision",
+          "path": "Parameters.InputKeys[6].Precision",
+          "type": "integer",
+          "required": false,
+          "default": 0,
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[6].Precision`.",
+          "example": 0,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Units",
+          "path": "Parameters.InputKeys[6].Units",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[6].Units`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Formula",
+          "path": "Parameters.InputKeys[6].Formula",
+          "type": "string",
+          "required": false,
+          "default": "methodoindex",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[6].Formula`.",
+          "example": "methodoindex",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OperateOnKeys",
+          "path": "Parameters.InputKeys[6].OperateOnKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "methodoindex",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.InputKeys[6].OperateOnKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.InputKeys[6].Type",
+          "type": "string",
+          "required": false,
+          "default": "LIVE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[6].Type`.",
+          "example": "LIVE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Display",
+          "path": "Parameters.InputKeys[6].Display",
+          "type": "string",
+          "required": false,
+          "default": "Evaluation Method in Use",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[6].Display`.",
+          "example": "Evaluation Method in Use",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Description",
+          "path": "Parameters.InputKeys[7].Description",
+          "type": "string",
+          "required": false,
+          "default": "Choice of calculation model",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[7].Description`.",
+          "example": "Choice of calculation model",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Key",
+          "path": "Parameters.InputKeys[7].Key",
+          "type": "string",
+          "required": false,
+          "default": "calcchoice",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[7].Key`.",
+          "example": "calcchoice",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Precision",
+          "path": "Parameters.InputKeys[7].Precision",
+          "type": "integer",
+          "required": false,
+          "default": 0,
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[7].Precision`.",
+          "example": 0,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Units",
+          "path": "Parameters.InputKeys[7].Units",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[7].Units`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Formula",
+          "path": "Parameters.InputKeys[7].Formula",
+          "type": "string",
+          "required": false,
+          "default": "modelindex",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[7].Formula`.",
+          "example": "modelindex",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OperateOnKeys",
+          "path": "Parameters.InputKeys[7].OperateOnKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "modelindex",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.InputKeys[7].OperateOnKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.InputKeys[7].Type",
+          "type": "string",
+          "required": false,
+          "default": "LIVE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[7].Type`.",
+          "example": "LIVE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Display",
+          "path": "Parameters.InputKeys[7].Display",
+          "type": "string",
+          "required": false,
+          "default": "Calculation Model in Use",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[7].Display`.",
+          "example": "Calculation Model in Use",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "INPUT_SCREEN",
+      "cluster": "Testing",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": [
+        "methodoindex",
+        "modelindex",
+        "peakMarketShare",
+        "penetration",
+        "tamQA",
+        "volumeuos"
+      ]
+    },
+    {
+      "id": "widget:app-structure:CateAssignPage",
+      "name": "Project: Categories",
+      "identifier": "CateAssignPage",
+      "description": "Rendered to users as 'Project: Categories'. Appears in the Classification cluster. Uses the `ProjectCategoryAssignment` command.",
+      "layer": "app-structure",
+      "fields": [],
+      "command": "ProjectCategoryAssignment",
+      "cluster": "Classification",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:INPUTS:AdjacencyAssessment",
+      "name": "INPUTS:  Adjacency Assessment",
+      "identifier": "INPUTS:AdjacencyAssessment",
+      "description": "Rendered to users as 'INPUTS:  Adjacency Assessment'. Appears in the Classification cluster. Uses the `INPUT_SCREEN` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "InputKeys",
+          "path": "Parameters.InputKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "technologyCAN",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "MarketCAN",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.InputKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "INPUT_SCREEN",
+      "cluster": "Classification",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": [
+        "MarketCAN",
+        "technologyCAN"
+      ]
+    },
+    {
+      "id": "widget:app-structure:treeTree",
+      "name": "Adjacency Definitions",
+      "identifier": "treeTree",
+      "description": "Rendered to users as 'Adjacency Definitions'. Appears in the Classification cluster. Uses the `IMAGE` command. Currently marked as not visible.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "Adjacency!adjacenyDefs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "Adjacency!adjacenyDefs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "tree",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "tree",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.Type",
+          "type": "string",
+          "required": false,
+          "default": "RANGE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Type`.",
+          "example": "RANGE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "FitToScreen",
+          "path": "Parameters.FitToScreen",
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FitToScreen`.",
+          "example": false,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "IMAGE",
+      "cluster": "Classification",
+      "visible": false,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:INPUT:ProjectStartDate",
+      "name": "INPUT:  Project Start Date",
+      "identifier": "INPUT:ProjectStartDate",
+      "description": "Rendered to users as 'INPUT:  Project Start Date'. Appears in the Classification cluster. Uses the `INPUT_SCREEN` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "InputKeys",
+          "path": "Parameters.InputKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Description",
+          "path": "Parameters.InputKeys[3].Description",
+          "type": "string",
+          "required": false,
+          "default": "Choice of evaluation method",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[3].Description`.",
+          "example": "Choice of evaluation method",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Key",
+          "path": "Parameters.InputKeys[3].Key",
+          "type": "string",
+          "required": false,
+          "default": "evalchoice",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[3].Key`.",
+          "example": "evalchoice",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Precision",
+          "path": "Parameters.InputKeys[3].Precision",
+          "type": "integer",
+          "required": false,
+          "default": 0,
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[3].Precision`.",
+          "example": 0,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Units",
+          "path": "Parameters.InputKeys[3].Units",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[3].Units`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Formula",
+          "path": "Parameters.InputKeys[3].Formula",
+          "type": "string",
+          "required": false,
+          "default": "methodoindex",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[3].Formula`.",
+          "example": "methodoindex",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OperateOnKeys",
+          "path": "Parameters.InputKeys[3].OperateOnKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "methodoindex",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.InputKeys[3].OperateOnKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.InputKeys[3].Type",
+          "type": "string",
+          "required": false,
+          "default": "LIVE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[3].Type`.",
+          "example": "LIVE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Display",
+          "path": "Parameters.InputKeys[3].Display",
+          "type": "string",
+          "required": false,
+          "default": "Evaluation Method in Use",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[3].Display`.",
+          "example": "Evaluation Method in Use",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Description",
+          "path": "Parameters.InputKeys[4].Description",
+          "type": "string",
+          "required": false,
+          "default": "Choice of calculation model",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[4].Description`.",
+          "example": "Choice of calculation model",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Key",
+          "path": "Parameters.InputKeys[4].Key",
+          "type": "string",
+          "required": false,
+          "default": "calcchoice",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[4].Key`.",
+          "example": "calcchoice",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Precision",
+          "path": "Parameters.InputKeys[4].Precision",
+          "type": "integer",
+          "required": false,
+          "default": 0,
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[4].Precision`.",
+          "example": 0,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Units",
+          "path": "Parameters.InputKeys[4].Units",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[4].Units`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Formula",
+          "path": "Parameters.InputKeys[4].Formula",
+          "type": "string",
+          "required": false,
+          "default": "modelindex",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[4].Formula`.",
+          "example": "modelindex",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OperateOnKeys",
+          "path": "Parameters.InputKeys[4].OperateOnKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "modelindex",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.InputKeys[4].OperateOnKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.InputKeys[4].Type",
+          "type": "string",
+          "required": false,
+          "default": "LIVE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[4].Type`.",
+          "example": "LIVE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Display",
+          "path": "Parameters.InputKeys[4].Display",
+          "type": "string",
+          "required": false,
+          "default": "Calculation Model in Use",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[4].Display`.",
+          "example": "Calculation Model in Use",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "INPUT_SCREEN",
+      "cluster": "Classification",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": [
+        "accretive",
+        "accretiveexp",
+        "methodoindex",
+        "modelindex",
+        "projectStartDate"
+      ]
+    },
+    {
+      "id": "widget:app-structure:INPUTTABLE:DevelopmentCostsandTiming",
+      "name": "INPUT TABLE: Development Costs and Timing",
+      "identifier": "INPUTTABLE:DevelopmentCostsandTiming",
+      "description": "Rendered to users as 'INPUT TABLE: Development Costs and Timing'. Appears in the Development Plan cluster. Uses the `TABLE_INPUT` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "InputKey",
+          "path": "Parameters.InputKey",
+          "type": "string",
+          "required": false,
+          "default": "devInputs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKey`.",
+          "example": "devInputs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "TABLE_INPUT",
+      "cluster": "Development Plan",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": [
+        "devInputs"
+      ]
+    },
+    {
+      "id": "widget:app-structure:INPUTS:ProbabilityMatrix",
+      "name": "INPUTS:  Maturity Assessment",
+      "identifier": "INPUTS:ProbabilityMatrix",
+      "description": "Rendered to users as 'INPUTS:  Maturity Assessment'. Appears in the Development Plan cluster. Uses the `INPUT_SCREEN` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "InputKeys",
+          "path": "Parameters.InputKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "technology",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "valueProp",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "manufacturing",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.InputKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "INPUT_SCREEN",
+      "cluster": "Development Plan",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": [
+        "manufacturing",
+        "technology",
+        "valueProp"
+      ]
+    },
+    {
+      "id": "widget:app-structure:devPlanDevPlan",
+      "name": "Development Plan Summary",
+      "identifier": "devPlanDevPlan",
+      "description": "Rendered to users as 'Development Plan Summary'. Appears in the Development Plan cluster. Uses the `IMAGE` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "DevPlan!devPlan",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "DevPlan!devPlan",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "devPlan",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "devPlan",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.Type",
+          "type": "string",
+          "required": false,
+          "default": "RANGE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Type`.",
+          "example": "RANGE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "FitToScreen",
+          "path": "Parameters.FitToScreen",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FitToScreen`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "IMAGE",
+      "cluster": "Development Plan",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:devTreeDevTree",
+      "name": "Development Phase Tree",
+      "identifier": "devTreeDevTree",
+      "description": "Rendered to users as 'Development Phase Tree'. Appears in the Development Plan cluster. Uses the `IMAGE` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "DevTree!devTree",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "DevTree!devTree",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "devTree",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "devTree",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.Type",
+          "type": "string",
+          "required": false,
+          "default": "RANGE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Type`.",
+          "example": "RANGE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "FitToScreen",
+          "path": "Parameters.FitToScreen",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FitToScreen`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "IMAGE",
+      "cluster": "Development Plan",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:ProbSuccessAnalysisDevTree",
+      "name": "Probability of Success Analysis",
+      "identifier": "ProbSuccessAnalysisDevTree",
+      "description": "Rendered to users as 'Probability of Success Analysis'. Appears in the Development Plan cluster. Uses the `IMAGE` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "DevTree!ProbSuccessAnalysis",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "DevTree!ProbSuccessAnalysis",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "ProbSuccessAnalysis",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "ProbSuccessAnalysis",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.Type",
+          "type": "string",
+          "required": false,
+          "default": "RANGE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Type`.",
+          "example": "RANGE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "FitToScreen",
+          "path": "Parameters.FitToScreen",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FitToScreen`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "IMAGE",
+      "cluster": "Development Plan",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:phasseProbReportProbabilityMatrix",
+      "name": "PoS Analysis",
+      "identifier": "phasseProbReportProbabilityMatrix",
+      "description": "Rendered to users as 'PoS Analysis'. Appears in the Development Plan cluster. Uses the `IMAGE` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "ProbabilityMatrix!phasseProbReport",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "ProbabilityMatrix!phasseProbReport",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "phasseProbReport",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "phasseProbReport",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.Type",
+          "type": "string",
+          "required": false,
+          "default": "RANGE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Type`.",
+          "example": "RANGE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "FitToScreen",
+          "path": "Parameters.FitToScreen",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FitToScreen`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "IMAGE",
+      "cluster": "Development Plan",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:probMatrixRubrik",
+      "name": "Probability Matrix Rubrik",
+      "identifier": "probMatrixRubrik",
+      "description": "Rendered to users as 'Probability Matrix Rubrik'. Appears in the Development Plan cluster. Uses the `IMAGE` command. Currently marked as not visible.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "Rubrik!probMatrixRubrik",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "Rubrik!probMatrixRubrik",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "probMatrixRubrik",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "probMatrixRubrik",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.Type",
+          "type": "string",
+          "required": false,
+          "default": "RANGE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Type`.",
+          "example": "RANGE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "FitToScreen",
+          "path": "Parameters.FitToScreen",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FitToScreen`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "IMAGE",
+      "cluster": "Development Plan",
+      "visible": false,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:DevResourcesByYearResults",
+      "name": "Resources By Year",
+      "identifier": "DevResourcesByYearResults",
+      "description": "Rendered to users as 'Resources By Year'. Appears in the Development Plan cluster. Uses the `TABLE` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "Results!DevResourcesByYear",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "Results!DevResourcesByYear",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "DevResourcesByYear",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "DevResourcesByYear",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Pnl",
+          "path": "Parameters.Pnl",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Pnl`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "TABLE",
+      "cluster": "Development Plan",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:INPUTS:MarketSize&Timing",
+      "name": "INPUTS:  Market Size",
+      "identifier": "INPUTS:MarketSize&Timing",
+      "description": "Rendered to users as 'INPUTS:  Market Size'. Appears in the Commercial Impact cluster. Uses the `INPUT_SCREEN` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "InputKeys",
+          "path": "Parameters.InputKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Description",
+          "path": "Parameters.InputKeys[3].Description",
+          "type": "string",
+          "required": false,
+          "default": "Gross Revenue in a Mature Year ($M)",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[3].Description`.",
+          "example": "Gross Revenue in a Mature Year ($M)",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Key",
+          "path": "Parameters.InputKeys[3].Key",
+          "type": "string",
+          "required": false,
+          "default": "grossRev",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[3].Key`.",
+          "example": "grossRev",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Precision",
+          "path": "Parameters.InputKeys[3].Precision",
+          "type": "integer",
+          "required": false,
+          "default": 2,
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[3].Precision`.",
+          "example": 2,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Units",
+          "path": "Parameters.InputKeys[3].Units",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[3].Units`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Formula",
+          "path": "Parameters.InputKeys[3].Formula",
+          "type": "string",
+          "required": false,
+          "default": "tam*share*asp/1000000",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[3].Formula`.",
+          "example": "tam*share*asp/1000000",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OperateOnKeys",
+          "path": "Parameters.InputKeys[3].OperateOnKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "tam",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "share",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "asp",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.InputKeys[3].OperateOnKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.InputKeys[3].Type",
+          "type": "string",
+          "required": false,
+          "default": "LIVE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[3].Type`.",
+          "example": "LIVE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Display",
+          "path": "Parameters.InputKeys[3].Display",
+          "type": "string",
+          "required": false,
+          "default": "Gross Revenue in a Mature Year ($M)",
+          "allowedValues": [],
+          "description": "Documents `Parameters.InputKeys[3].Display`.",
+          "example": "Gross Revenue in a Mature Year ($M)",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "INPUT_SCREEN",
+      "cluster": "Commercial Impact",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": [
+        "asp",
+        "share",
+        "tam"
+      ]
+    },
+    {
+      "id": "widget:app-structure:INPUTS:ProjectEconomics",
+      "name": "INPUTS:  Costs",
+      "identifier": "INPUTS:ProjectEconomics",
+      "description": "Rendered to users as 'INPUTS:  Costs'. Appears in the Commercial Impact cluster. Uses the `INPUT_SCREEN` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "InputKeys",
+          "path": "Parameters.InputKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "bom",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "gnaCosts",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "salesCosts",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.InputKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "INPUT_SCREEN",
+      "cluster": "Commercial Impact",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": [
+        "bom",
+        "gnaCosts",
+        "salesCosts"
+      ]
+    },
+    {
+      "id": "widget:app-structure:INPUTS:ProjectLifeCycle",
+      "name": "INPUTS:  Project Life Cycle",
+      "identifier": "INPUTS:ProjectLifeCycle",
+      "description": "Rendered to users as 'INPUTS:  Project Life Cycle'. Appears in the Commercial Impact cluster. Uses the `INPUT_SCREEN` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "InputKeys",
+          "path": "Parameters.InputKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "rampDuration",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "inMarketDuration",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "rampDownDuration",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.InputKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "INPUT_SCREEN",
+      "cluster": "Commercial Impact",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": [
+        "inMarketDuration",
+        "rampDownDuration",
+        "rampDuration"
+      ]
+    },
+    {
+      "id": "widget:app-structure:productRampCalculations",
+      "name": "Project Lifecycle",
+      "identifier": "productRampCalculations",
+      "description": "Rendered to users as 'Project Lifecycle'. Appears in the Commercial Impact cluster. Uses the `IMAGE` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "Calculations!productRamp",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "Calculations!productRamp",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "productRamp",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "productRamp",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.Type",
+          "type": "string",
+          "required": false,
+          "default": "RANGE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Type`.",
+          "example": "RANGE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "FitToScreen",
+          "path": "Parameters.FitToScreen",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FitToScreen`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "IMAGE",
+      "cluster": "Commercial Impact",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:matureYearCalcMature Year Calculation",
+      "name": "Mature Year Example Calculation",
+      "identifier": "matureYearCalcMature Year Calculation",
+      "description": "Rendered to users as 'Mature Year Example Calculation'. Appears in the Commercial Impact cluster. Uses the `IMAGE` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "'Mature Year Calculation'!matureYearCalc",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "'Mature Year Calculation'!matureYearCalc",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "matureYearCalc",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "matureYearCalc",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.Type",
+          "type": "string",
+          "required": false,
+          "default": "RANGE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Type`.",
+          "example": "RANGE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "FitToScreen",
+          "path": "Parameters.FitToScreen",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FitToScreen`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "IMAGE",
+      "cluster": "Commercial Impact",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:Tornado",
+      "name": "Tornado",
+      "identifier": "Tornado",
+      "description": "Rendered to users as 'Tornado'. Appears in the Commercial Impact cluster. Uses the `TORNADODIST` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "ChartTitle",
+          "path": "Parameters.ChartTitle",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.ChartTitle`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "CombinedUncertaintyLabel",
+          "path": "Parameters.CombinedUncertaintyLabel",
+          "type": "string",
+          "required": false,
+          "default": "Project Combined Uncertainty",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CombinedUncertaintyLabel`.",
+          "example": "Project Combined Uncertainty",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Depth",
+          "path": "Parameters.Depth",
+          "type": "integer",
+          "required": false,
+          "default": 3,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Depth`.",
+          "example": 3,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ValueMetricKeys",
+          "path": "Parameters.ValueMetricKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "npvOperatingProfit",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus3",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus5",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus10",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus20",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus25",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus3",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus5",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus10",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus20",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus25",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.ValueMetricKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Weights",
+          "path": "Parameters.Weights",
+          "type": "object",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Weights`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "High",
+          "path": "Parameters.Weights.High",
+          "type": "number",
+          "required": false,
+          "default": 0.25,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Weights.High`.",
+          "example": 0.25,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Med",
+          "path": "Parameters.Weights.Med",
+          "type": "number",
+          "required": false,
+          "default": 0.5,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Weights.Med`.",
+          "example": 0.5,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Low",
+          "path": "Parameters.Weights.Low",
+          "type": "number",
+          "required": false,
+          "default": 0.25,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Weights.Low`.",
+          "example": 0.25,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "MetaLogKeys",
+          "path": "Parameters.MetaLogKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "npvOperatingProfit",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus3",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus5",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus10",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus20",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus25",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus3",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus5",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus10",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus20",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus25",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.MetaLogKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "TORNADODIST",
+      "cluster": "Commercial Impact",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": [
+        "grossMarginBaseYearPlus10",
+        "grossMarginBaseYearPlus20",
+        "grossMarginBaseYearPlus25",
+        "grossMarginBaseYearPlus3",
+        "grossMarginBaseYearPlus5",
+        "grossRevenueBaseYearPlus10",
+        "grossRevenueBaseYearPlus20",
+        "grossRevenueBaseYearPlus25",
+        "grossRevenueBaseYearPlus3",
+        "grossRevenueBaseYearPlus5",
+        "npvOperatingProfit"
+      ]
+    },
+    {
+      "id": "widget:app-structure:NewWaterfall",
+      "name": "Waterfall",
+      "identifier": "NewWaterfall",
+      "description": "Rendered to users as 'Waterfall'. Appears in the Commercial Impact cluster. Uses the `WATERFALL` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "Waterfall!waterfall",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "Waterfall!waterfall",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "waterfall",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "waterfall",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Sets",
+          "path": "Parameters.Sets",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Units",
+          "path": "Parameters.Sets[0].Units",
+          "type": "string",
+          "required": false,
+          "default": "million dollars",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].Units`.",
+          "example": "million dollars",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "yTitle",
+          "path": "Parameters.Sets[0].yTitle",
+          "type": "string",
+          "required": false,
+          "default": "Net Present Value",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].yTitle`.",
+          "example": "Net Present Value",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "name",
+          "path": "Parameters.Sets[0].name",
+          "type": "string",
+          "required": false,
+          "default": "Net Present Value",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].name`.",
+          "example": "Net Present Value",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.Sets[0].OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "waterfall",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].OutputKey`.",
+          "example": "waterfall",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "WATERFALL",
+      "cluster": "Commercial Impact",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:baseCaseCalculationsTableResults",
+      "name": "Base Case Calculations",
+      "identifier": "baseCaseCalculationsTableResults",
+      "description": "Rendered to users as 'Base Case Calculations'. Appears in the Financial Tables & Reports cluster. Uses the `TABLE` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "Results!baseCaseCalculationsTable",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "Results!baseCaseCalculationsTable",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "baseCaseCalculationsTable",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "baseCaseCalculationsTable",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Pnl",
+          "path": "Parameters.Pnl",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Pnl`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "TABLE",
+      "cluster": "Financial Tables & Reports",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:baseCaseFinancialSummaryResults",
+      "name": "Base Case Financial Report",
+      "identifier": "baseCaseFinancialSummaryResults",
+      "description": "Rendered to users as 'Base Case Financial Report'. Appears in the Financial Tables & Reports cluster. Uses the `TABLE` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "Results!baseCaseFinancialSummary",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "Results!baseCaseFinancialSummary",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "baseCaseFinancialSummary",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "baseCaseFinancialSummary",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Pnl",
+          "path": "Parameters.Pnl",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Pnl`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "TABLE",
+      "cluster": "Financial Tables & Reports",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:ProbabilityWeightedFinancialSummaryResults",
+      "name": "Probability-Adjusted Financial Report",
+      "identifier": "ProbabilityWeightedFinancialSummaryResults",
+      "description": "Rendered to users as 'Probability-Adjusted Financial Report'. Appears in the Financial Tables & Reports cluster. Uses the `TABLE` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "Results!ProbabilityWeightedFinancialSummary",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "Results!ProbabilityWeightedFinancialSummary",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "ProbabilityWeightedFinancialSummary",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "ProbabilityWeightedFinancialSummary",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Pnl",
+          "path": "Parameters.Pnl",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Pnl`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "TABLE",
+      "cluster": "Financial Tables & Reports",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:FancyTreeFancyTree",
+      "name": "Decision Tree",
+      "identifier": "FancyTreeFancyTree",
+      "description": "Rendered to users as 'Decision Tree'. Appears in the Analysis cluster. Uses the `IMAGE` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "FancyTree!FancyTree",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "FancyTree!FancyTree",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "FancyTree",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "FancyTree",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Type",
+          "path": "Parameters.Type",
+          "type": "string",
+          "required": false,
+          "default": "RANGE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Type`.",
+          "example": "RANGE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "FitToScreen",
+          "path": "Parameters.FitToScreen",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FitToScreen`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "IMAGE",
+      "cluster": "Analysis",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:EnvelopeChart",
+      "name": "Envelope Chart",
+      "identifier": "EnvelopeChart",
+      "description": "Rendered to users as 'Envelope Chart'. Uses the `ENVELOPE_CHART` command. Currently marked as not visible.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "MetaLogID",
+          "path": "Parameters.MetaLogID",
+          "type": "string",
+          "required": false,
+          "default": "NPVFullDistributionGivenSuccess",
+          "allowedValues": [],
+          "description": "Documents `Parameters.MetaLogID`.",
+          "example": "NPVFullDistributionGivenSuccess",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ReferenceTableID",
+          "path": "Parameters.ReferenceTableID",
+          "type": "string",
+          "required": false,
+          "default": "baseCaseCalculationsTable",
+          "allowedValues": [],
+          "description": "Documents `Parameters.ReferenceTableID`.",
+          "example": "baseCaseCalculationsTable",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "MetaLogKeysTableIndexMap",
+          "path": "Parameters.MetaLogKeysTableIndexMap",
+          "type": "object",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.MetaLogKeysTableIndexMap`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "grossMarginBaseYearPlus3",
+          "path": "Parameters.MetaLogKeysTableIndexMap.grossMarginBaseYearPlus3",
+          "type": "integer",
+          "required": false,
+          "default": 4,
+          "allowedValues": [],
+          "description": "Documents `Parameters.MetaLogKeysTableIndexMap.grossMarginBaseYearPlus3`.",
+          "example": 4,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "grossMarginBaseYearPlus5",
+          "path": "Parameters.MetaLogKeysTableIndexMap.grossMarginBaseYearPlus5",
+          "type": "integer",
+          "required": false,
+          "default": 6,
+          "allowedValues": [],
+          "description": "Documents `Parameters.MetaLogKeysTableIndexMap.grossMarginBaseYearPlus5`.",
+          "example": 6,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "grossMarginBaseYearPlus10",
+          "path": "Parameters.MetaLogKeysTableIndexMap.grossMarginBaseYearPlus10",
+          "type": "integer",
+          "required": false,
+          "default": 11,
+          "allowedValues": [],
+          "description": "Documents `Parameters.MetaLogKeysTableIndexMap.grossMarginBaseYearPlus10`.",
+          "example": 11,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ChartTitle",
+          "path": "Parameters.ChartTitle",
+          "type": "string",
+          "required": false,
+          "default": "Gross Maring Envelope Chart",
+          "allowedValues": [],
+          "description": "Documents `Parameters.ChartTitle`.",
+          "example": "Gross Maring Envelope Chart",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "ENVELOPE_CHART",
+      "cluster": null,
+      "visible": false,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:summaryTableResults",
+      "name": "Summary",
+      "identifier": "summaryTableResults",
+      "description": "Rendered to users as 'Summary'. Appears in the Analysis cluster. Uses the `TABLE` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "CellLink",
+          "path": "Parameters.CellLink",
+          "type": "string",
+          "required": false,
+          "default": "Results!summaryTable",
+          "allowedValues": [],
+          "description": "Documents `Parameters.CellLink`.",
+          "example": "Results!summaryTable",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "OutputKey",
+          "path": "Parameters.OutputKey",
+          "type": "string",
+          "required": false,
+          "default": "summaryTable",
+          "allowedValues": [],
+          "description": "Documents `Parameters.OutputKey`.",
+          "example": "summaryTable",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Pnl",
+          "path": "Parameters.Pnl",
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Pnl`.",
+          "example": false,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "TABLE",
+      "cluster": "Analysis",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:NPVFullDistributionGivenSuccess",
+      "name": "NPV Full Distribution Given Success",
+      "identifier": "NPVFullDistributionGivenSuccess",
+      "description": "Rendered to users as 'NPV Full Distribution Given Success'. Appears in the Analysis cluster. Uses the `METALOG_DISPLAY` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "MetaLogKeys",
+          "path": "Parameters.MetaLogKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "npvOperatingProfit",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus3",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus5",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus10",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus20",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus25",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.MetaLogKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "CalcMVSFromFittedPoints",
+          "path": "Parameters.CalcMVSFromFittedPoints",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.CalcMVSFromFittedPoints`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "METALOG_DISPLAY",
+      "cluster": "Analysis",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": [
+        "grossMarginBaseYearPlus10",
+        "grossMarginBaseYearPlus20",
+        "grossMarginBaseYearPlus25",
+        "grossMarginBaseYearPlus3",
+        "grossMarginBaseYearPlus5",
+        "npvOperatingProfit"
+      ]
+    },
+    {
+      "id": "widget:app-structure:NPVFullDistribution",
+      "name": "NPV Full Distribution",
+      "identifier": "NPVFullDistribution",
+      "description": "Rendered to users as 'NPV Full Distribution'. Appears in the Analysis cluster. Uses the `METALOG_DISPLAY` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "MetaLogKeys",
+          "path": "Parameters.MetaLogKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "npvOperatingProfit",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.MetaLogKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "FailureBranch",
+          "path": "Parameters.FailureBranch",
+          "type": "object",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Stages",
+          "path": "Parameters.FailureBranch.Stages",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "NodeLookup",
+          "path": "Parameters.FailureBranch.Stages[0].NodeLookup",
+          "type": "string",
+          "required": false,
+          "default": "Outputs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[0].NodeLookup`.",
+          "example": "Outputs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ProbabilityKey",
+          "path": "Parameters.FailureBranch.Stages[0].ProbabilityKey",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[0].ProbabilityKey`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "SubtractionValueKey",
+          "path": "Parameters.FailureBranch.Stages[0].SubtractionValueKey",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[0].SubtractionValueKey`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ProbabilityFailureOfStageKey",
+          "path": "Parameters.FailureBranch.Stages[0].ProbabilityFailureOfStageKey",
+          "type": "string",
+          "required": false,
+          "default": "pFailPhase1",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[0].ProbabilityFailureOfStageKey`.",
+          "example": "pFailPhase1",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "CumeCostOfStageKey",
+          "path": "Parameters.FailureBranch.Stages[0].CumeCostOfStageKey",
+          "type": "string",
+          "required": false,
+          "default": "cumeCostPhase1",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[0].CumeCostOfStageKey`.",
+          "example": "cumeCostPhase1",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "NodeLookup",
+          "path": "Parameters.FailureBranch.Stages[1].NodeLookup",
+          "type": "string",
+          "required": false,
+          "default": "Outputs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[1].NodeLookup`.",
+          "example": "Outputs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ProbabilityKey",
+          "path": "Parameters.FailureBranch.Stages[1].ProbabilityKey",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[1].ProbabilityKey`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "SubtractionValueKey",
+          "path": "Parameters.FailureBranch.Stages[1].SubtractionValueKey",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[1].SubtractionValueKey`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ProbabilityFailureOfStageKey",
+          "path": "Parameters.FailureBranch.Stages[1].ProbabilityFailureOfStageKey",
+          "type": "string",
+          "required": false,
+          "default": "pFailPhase2",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[1].ProbabilityFailureOfStageKey`.",
+          "example": "pFailPhase2",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "CumeCostOfStageKey",
+          "path": "Parameters.FailureBranch.Stages[1].CumeCostOfStageKey",
+          "type": "string",
+          "required": false,
+          "default": "cumeCostPhase2",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[1].CumeCostOfStageKey`.",
+          "example": "cumeCostPhase2",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "NodeLookup",
+          "path": "Parameters.FailureBranch.Stages[2].NodeLookup",
+          "type": "string",
+          "required": false,
+          "default": "Outputs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[2].NodeLookup`.",
+          "example": "Outputs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ProbabilityKey",
+          "path": "Parameters.FailureBranch.Stages[2].ProbabilityKey",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[2].ProbabilityKey`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "SubtractionValueKey",
+          "path": "Parameters.FailureBranch.Stages[2].SubtractionValueKey",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[2].SubtractionValueKey`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ProbabilityFailureOfStageKey",
+          "path": "Parameters.FailureBranch.Stages[2].ProbabilityFailureOfStageKey",
+          "type": "string",
+          "required": false,
+          "default": "pFailPhase3",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[2].ProbabilityFailureOfStageKey`.",
+          "example": "pFailPhase3",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "CumeCostOfStageKey",
+          "path": "Parameters.FailureBranch.Stages[2].CumeCostOfStageKey",
+          "type": "string",
+          "required": false,
+          "default": "cumeCostPhase3",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[2].CumeCostOfStageKey`.",
+          "example": "cumeCostPhase3",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "SubtractCostGivenSuccess",
+          "path": "Parameters.FailureBranch.SubtractCostGivenSuccess",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.SubtractCostGivenSuccess`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "CalcMVSFromFittedPoints",
+          "path": "Parameters.CalcMVSFromFittedPoints",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.CalcMVSFromFittedPoints`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "METALOG_DISPLAY",
+      "cluster": "Analysis",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": [
+        "cumeCostPhase1",
+        "cumeCostPhase2",
+        "cumeCostPhase3",
+        "npvOperatingProfit",
+        "pFailPhase1",
+        "pFailPhase2",
+        "pFailPhase3"
+      ]
+    },
+    {
+      "id": "widget:app-structure:valueProfile",
+      "name": "Leaf Scatter Plot: Market Share vs Operating Profit",
+      "identifier": "valueProfile",
+      "description": "Rendered to users as 'Leaf Scatter Plot: Market Share vs Operating Profit'. Appears in the Analysis cluster. Uses the `SCATTER_PLOT` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "SameScale",
+          "path": "Parameters.SameScale",
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "allowedValues": [],
+          "description": "Documents `Parameters.SameScale`.",
+          "example": false,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Sets",
+          "path": "Parameters.Sets",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "y",
+          "path": "Parameters.Sets[0].y",
+          "type": "string",
+          "required": false,
+          "default": "Outputs['OperatingProfit']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].y`.",
+          "example": "Outputs['OperatingProfit']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "x",
+          "path": "Parameters.Sets[0].x",
+          "type": "string",
+          "required": false,
+          "default": "Outputs['MarketShare']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].x`.",
+          "example": "Outputs['MarketShare']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "xTitle",
+          "path": "Parameters.Sets[0].xTitle",
+          "type": "string",
+          "required": false,
+          "default": "Market Share",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].xTitle`.",
+          "example": "Market Share",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "yTitle",
+          "path": "Parameters.Sets[0].yTitle",
+          "type": "string",
+          "required": false,
+          "default": "Operating Profit",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].yTitle`.",
+          "example": "Operating Profit",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "name",
+          "path": "Parameters.Sets[0].name",
+          "type": "string",
+          "required": false,
+          "default": "Market Share vs Operating Profit",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].name`.",
+          "example": "Market Share vs Operating Profit",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "SCATTER_PLOT",
+      "cluster": "Analysis",
+      "visible": null,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:app-structure:GrossMargin_RevenueFullDistribution",
+      "name": "Gross Margin/Revenue Full Distribution",
+      "identifier": "GrossMargin_RevenueFullDistribution",
+      "description": "Rendered to users as 'Gross Margin/Revenue Full Distribution'. Appears in the Analysis cluster. Uses the `METALOG_DISPLAY` command.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "MetaLogKeys",
+          "path": "Parameters.MetaLogKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "grossMarginBaseYearPlus3",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus5",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus10",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus3",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus5",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus10",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.MetaLogKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "FailureBranch",
+          "path": "Parameters.FailureBranch",
+          "type": "object",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Stages",
+          "path": "Parameters.FailureBranch.Stages",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "NodeLookup",
+          "path": "Parameters.FailureBranch.Stages[0].NodeLookup",
+          "type": "string",
+          "required": false,
+          "default": "Outputs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[0].NodeLookup`.",
+          "example": "Outputs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ProbabilityKey",
+          "path": "Parameters.FailureBranch.Stages[0].ProbabilityKey",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[0].ProbabilityKey`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "SubtractionValueKey",
+          "path": "Parameters.FailureBranch.Stages[0].SubtractionValueKey",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[0].SubtractionValueKey`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ProbabilityFailureOfStageKey",
+          "path": "Parameters.FailureBranch.Stages[0].ProbabilityFailureOfStageKey",
+          "type": "string",
+          "required": false,
+          "default": "pFailPhase1",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[0].ProbabilityFailureOfStageKey`.",
+          "example": "pFailPhase1",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "CumeCostOfStageKey",
+          "path": "Parameters.FailureBranch.Stages[0].CumeCostOfStageKey",
+          "type": "string",
+          "required": false,
+          "default": "revCostPhase1",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[0].CumeCostOfStageKey`.",
+          "example": "revCostPhase1",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "NodeLookup",
+          "path": "Parameters.FailureBranch.Stages[1].NodeLookup",
+          "type": "string",
+          "required": false,
+          "default": "Outputs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[1].NodeLookup`.",
+          "example": "Outputs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ProbabilityKey",
+          "path": "Parameters.FailureBranch.Stages[1].ProbabilityKey",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[1].ProbabilityKey`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "SubtractionValueKey",
+          "path": "Parameters.FailureBranch.Stages[1].SubtractionValueKey",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[1].SubtractionValueKey`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ProbabilityFailureOfStageKey",
+          "path": "Parameters.FailureBranch.Stages[1].ProbabilityFailureOfStageKey",
+          "type": "string",
+          "required": false,
+          "default": "pFailPhase2",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[1].ProbabilityFailureOfStageKey`.",
+          "example": "pFailPhase2",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "CumeCostOfStageKey",
+          "path": "Parameters.FailureBranch.Stages[1].CumeCostOfStageKey",
+          "type": "string",
+          "required": false,
+          "default": "revCostPhase2",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[1].CumeCostOfStageKey`.",
+          "example": "revCostPhase2",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "NodeLookup",
+          "path": "Parameters.FailureBranch.Stages[2].NodeLookup",
+          "type": "string",
+          "required": false,
+          "default": "Outputs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[2].NodeLookup`.",
+          "example": "Outputs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ProbabilityKey",
+          "path": "Parameters.FailureBranch.Stages[2].ProbabilityKey",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[2].ProbabilityKey`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "SubtractionValueKey",
+          "path": "Parameters.FailureBranch.Stages[2].SubtractionValueKey",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[2].SubtractionValueKey`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ProbabilityFailureOfStageKey",
+          "path": "Parameters.FailureBranch.Stages[2].ProbabilityFailureOfStageKey",
+          "type": "string",
+          "required": false,
+          "default": "pFailPhase3",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[2].ProbabilityFailureOfStageKey`.",
+          "example": "pFailPhase3",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "CumeCostOfStageKey",
+          "path": "Parameters.FailureBranch.Stages[2].CumeCostOfStageKey",
+          "type": "string",
+          "required": false,
+          "default": "pFailPhase3",
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.Stages[2].CumeCostOfStageKey`.",
+          "example": "pFailPhase3",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "SubtractCostGivenSuccess",
+          "path": "Parameters.FailureBranch.SubtractCostGivenSuccess",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.FailureBranch.SubtractCostGivenSuccess`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "CalcMVSFromFittedPoints",
+          "path": "Parameters.CalcMVSFromFittedPoints",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.CalcMVSFromFittedPoints`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "METALOG_DISPLAY",
+      "cluster": "Analysis",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": [
+        "grossMarginBaseYearPlus10",
+        "grossMarginBaseYearPlus3",
+        "grossMarginBaseYearPlus5",
+        "grossRevenueBaseYearPlus10",
+        "grossRevenueBaseYearPlus3",
+        "grossRevenueBaseYearPlus5",
+        "pFailPhase1",
+        "pFailPhase2",
+        "pFailPhase3",
+        "revCostPhase1",
+        "revCostPhase2"
+      ]
+    },
+    {
+      "id": "widget:app-structure:IMPACT_MAPPING",
+      "name": "Impact Mapping",
+      "identifier": "IMPACT_MAPPING",
+      "description": "Displays mapping content with popup behavior and Post-It mode layout rules.",
+      "layer": "app-structure",
+      "fields": [
+        {
+          "name": "maxPopupLineCount",
+          "path": "Parameters.maxPopupLineCount",
+          "type": "number",
+          "required": false,
+          "default": 3,
+          "allowedValues": [
+            {
+              "value": 1,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 2,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 3,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 4,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Defines the maximum number of popup lines shown before truncation is applied.",
+          "example": 3,
+          "notes": "In Post-It mode, content exceeding the configured line count must be truncated and display ellipses behavior.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "IMPACT_MAPPING",
+      "cluster": "Documentation Examples",
+      "visible": true,
+      "sourcePath": "relavent-data/app-structure-docs.json#widgets",
+      "relatedKeys": []
+    }
+  ]
+}

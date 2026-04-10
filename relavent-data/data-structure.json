@@ -1,0 +1,1503 @@
+{
+    "ID": "QaAutomationDemo2021MakeSellMatureAssessment40Year",
+    "Description": "",
+    "ExcelFile": "QaAutomationDemo2021MakeSellMatureAssessment40Year_template.xlsx",
+    "Inputs": [
+      {
+        "CellLink": "Inputs!baseYear",
+        "Constraint": "double",
+        "Val": "2024",
+        "Key": "baseYear",
+        "Display": "Base Year for Analysis",
+        "Units": "calendar year",
+        "Type": "SCALAR",
+        "Inherited": true,
+        "Description": "Year to use for analysis.  Typically is the current year or sometimes the next calendar year depending on how portfolio planning is done."
+      },
+      {
+        "CellLink": "Inputs!discountRate",
+        "Constraint": "double",
+        "Val": "0.09",
+        "Key": "discountRate",
+        "Display": "Discount Rate",
+        "Options": {
+          "style": "percent",
+          "minimumFractionDigits": 2,
+          "maximumFractionDigits": 2
+        },
+        "Units": "%",
+        "Description": "Discount rate is the interest rate used by your company to determine the present value of future cash flow.  Many companies calculate their weighted average cost of capital (WACC) and use it as their discount rate for a new project.",
+        "Type": "SCALAR",
+        "Inherited": true
+      },
+      {
+        "CellLink": "Inputs!fteRate",
+        "Constraint": "double",
+        "Val": "200",
+        "Key": "fteRate",
+        "Display": "R&D FTE Rate",
+        "Options": {
+          "style": "currency",
+          "currency": "USD",
+          "minimumFractionDigits": 2,
+          "maximumFractionDigits": 2
+        },
+        "Units": "thousand dollars/year",
+        "Description": "Annual FTE (full-time equivalent) Rate",
+        "Type": "SCALAR",
+        "Inherited": true
+      },
+      {
+        "CellLink": "Inputs!marketingFteRate",
+        "Constraint": "double",
+        "Val": "160",
+        "Key": "marketingFteRate",
+        "Display": "Marketing FTE Rate",
+        "Options": {
+          "style": "currency",
+          "currency": "USD",
+          "minimumFractionDigits": 1,
+          "maximumFractionDigits": 2
+        },
+        "Units": "thousand dollars/year",
+        "Type": "SCALAR",
+        "Inherited": true,
+        "Description": "Annual FTE (full-time equivalent) Rate"
+      },
+      {
+        "CellLink": "Inputs!mfgFteRate",
+        "Constraint": "double",
+        "Val": "160",
+        "Key": "mfgFteRate",
+        "Display": "Manufacturing FTE Rate",
+        "Options": {
+          "style": "currency",
+          "currency": "USD",
+          "minimumFractionDigits": 1,
+          "maximumFractionDigits": 2
+        },
+        "Units": "thousand dollars/year",
+        "Description": "Annual FTE (full-time equivalent) Rate",
+        "Type": "SCALAR",
+        "Inherited": true
+      },
+      {
+        "CellLink": "Inputs!technologyCAN",
+        "Constraint": "integer",
+        "Val": 2,
+        "Max": 9,
+        "Min": 1,
+        "Increment": 1,
+        "Key": "technologyCAN",
+        "Display": "Technology",
+        "Description": "Core, Adjacent, Transformational - Technology",
+        "Units": "point",
+        "Type": "ANCHOREDSCALE",
+        "Anchors": [
+          {
+            "Text": "Core:  Same - no change required",
+            "Legend": "Core Same",
+            "Point": 1
+          },
+          {
+            "Text": "Core:  Tweak - in our wheelhouse, minor engineering changes",
+            "Legend": "Core Tweak",
+            "Point": 2
+          },
+          {
+            "Text": "Core: Incremental - development required in a technology domain we are strong",
+            "Legend": "Core Incremental",
+            "Point": 3
+          },
+          {
+            "Text": "Adjacent:  Near - application development in technology domain we are weak at.",
+            "Legend": "Adjacent Near",
+            "Point": 4
+          },
+          {
+            "Text": "Adjacent:  requires rethinking of our technology in less familiar, but relatable area",
+            "Legend": "Adjacent",
+            "Point": 5
+          },
+          {
+            "Text": "Adjacent:  Far - requires rethinking of our technology AND adoption of existing new capabilities of others",
+            "Legend": "Adjacent Far",
+            "Point": 6
+          },
+          {
+            "Text": "New to us:  requires fundamental technology that we do not have capabilities for, but are well known in the industry",
+            "Legend": "New to us",
+            "Point": 7
+          },
+          {
+            "Text": "New to all:  required rethinking known technologies to apply them in a new way",
+            "Legend": "New",
+            "Point": 8
+          },
+          {
+            "Text": "New to the world:  requires fundamental invention",
+            "Legend": "New",
+            "Point": 9
+          }
+        ]
+      },
+      {
+        "CellLink": "Inputs!MarketCAN",
+        "Constraint": "integer",
+        "Val": 2,
+        "Max": 9,
+        "Min": 1,
+        "Increment": 1,
+        "Key": "MarketCAN",
+        "Display": "Market",
+        "Units": "point",
+        "Description": "Core, Adjacent, Transformational - Market",
+        "Type": "ANCHOREDSCALE",
+        "Anchors": [
+          {
+            "Text": "Core:  Same - No New Marketing capabilities required",
+            "Legend": "Core Same",
+            "Point": 1
+          },
+          {
+            "Text": "Core:  Tweak -  in our wheelhouse, minor mkt changes or communication approach",
+            "Legend": "Core Tweak",
+            "Point": 2
+          },
+          {
+            "Text": "Core:  Incremental - development required in marketing or RTM space we are strong",
+            "Legend": "Core Incremental",
+            "Point": 3
+          },
+          {
+            "Text": "Adjacent:  Near - development required in a marking or RTM domain we are familiar but weak",
+            "Legend": "Adjacent Near",
+            "Point": 4
+          },
+          {
+            "Text": "Adjacent:  requires rethinking of our approach to the market in less familiar, but relatable area",
+            "Legend": "Adjacent",
+            "Point": 5
+          },
+          {
+            "Text": "Adjacent:  Far - requires rethinking of our marketing AND adoption of existing capabilities of others",
+            "Legend": "Adjacent Far",
+            "Point": 6
+          },
+          {
+            "Text": "New to us:  requires fundamental new marketing that we do not have capabilities for, but are well known in the industry",
+            "Legend": "New to us",
+            "Point": 7
+          },
+          {
+            "Text": "New to all:  requires rethinking known marketing/RTM approaches to apply them in a new way.",
+            "Legend": "New to all",
+            "Point": 8
+          },
+          {
+            "Text": "New to world:  unpracticed in the industry",
+            "Legend": "New to world",
+            "Point": 9
+          }
+        ]
+      },
+      {
+        "CellLink": "Inputs!tam",
+        "Constraint": "double",
+        "Val": [
+          0,
+          0,
+          0
+        ],
+        "Key": "tam",
+        "Display": "Market Size",
+        "Options": {
+          "notation": "compact",
+          "compactDisplay": "short",
+          "minimumFractionDigits": 1,
+          "maximumFractionDigits": 3
+        },
+        "Units": "units",
+        "Type": "DISTRIBUTION",
+        "Description": "Market Size represents the revenue opportunity available for a product or service."
+      },
+      {
+        "CellLink": "Inputs!share",
+        "Constraint": "double",
+        "Val": [
+          0,
+          0,
+          0
+        ],
+        "Key": "share",
+        "Display": "Market Share at Maturity",
+        "Options": {
+          "style": "percent",
+          "minimumFractionDigits": 1,
+          "maximumFractionDigits": 1
+        },
+        "Units": "%",
+        "Type": "DISTRIBUTION",
+        "Description": "Fraction of the Market Size that you will own at maturity of your product or service"
+      },
+      {
+        "CellLink": "Inputs!asp",
+        "Constraint": "double",
+        "Val": [
+          0,
+          0,
+          0
+        ],
+        "Key": "asp",
+        "Display": "Average Selling Price (ASP)",
+        "Options": {
+          "style": "currency",
+          "currency": "USD",
+          "minimumFractionDigits": 2,
+          "maximumFractionDigits": 2,
+          "trailingZeroDisplay": "stripIfInteger"
+        },
+        "Units": "$/unit",
+        "Type": "DISTRIBUTION",
+        "Description": "Average selling price at which you will sell a unit of product or service"
+      },
+      {
+        "CellLink": "Inputs!bom",
+        "Constraint": "double",
+        "Val": [
+          0,
+          0,
+          0
+        ],
+        "Key": "bom",
+        "Display": "Fixed Cost",
+        "Options": {
+          "style": "currency",
+          "currency": "USD",
+          "minimumFractionDigits": 2,
+          "maximumFractionDigits": 2,
+          "trailingZeroDisplay": "stripIfInteger"
+        },
+        "Units": "$/unit",
+        "Description": "Cost of direct labor and material costs to to produce one unit of your product or service. This may also be referred to as the cost of goods and services (COGS)",
+        "Type": "DISTRIBUTION"
+      },
+      {
+        "CellLink": "Inputs!gnaCosts",
+        "Constraint": "double",
+        "Val": [
+          0,
+          0,
+          0
+        ],
+        "Key": "gnaCosts",
+        "Display": "Variable Cost",
+        "Options": {
+          "style": "percent",
+          "minimumFractionDigits": 1,
+          "maximumFractionDigits": 1
+        },
+        "Units": "% of Gross Revenue",
+        "Type": "DISTRIBUTION",
+        "Description": "Above-the-line expenses other than direct labor and material costs (COGS) such as Commissions, Rebates, Channel Share, Returns, etc. In this model, this expense is calculated as a fraction of Gross Revenue for the goods\n or service."
+      },
+      {
+        "CellLink": "Inputs!salesCosts",
+        "Constraint": "double",
+        "Val": [
+          0,
+          0,
+          0
+        ],
+        "Key": "salesCosts",
+        "Display": "SG&A",
+        "Options": {
+          "style": "percent",
+          "minimumFractionDigits": 1,
+          "maximumFractionDigits": 1
+        },
+        "Units": "% of Gross Revenue",
+        "Type": "DISTRIBUTION",
+        "Description": "Selling, general and administrative expense (SG&A) is reported on the income statement as the sum of all direct and indirect selling expenses and all general and administrative expenses (G&A) of a company. SG&A, also known as SGA, includes all the costs not directly tied to making a product or performing a service. That is, SG&A includes the costs to sell and deliver products and services and the costs to manage the company.  In this model, this expense is calculated as a fraction of Gross Revenue for the goods\n or service."
+      },
+      {
+        "Description": "Volume Method enters UOS volume directly, Share Method enters Area Treated, Usage Rate, and Market Share to calculate UOS volume",
+        "Constraint": "text",
+        "CellLink": "Inputs!methodindex",
+        "Val": "Share",
+        "Key": "methodoindex",
+        "Units": "",
+        "Type": "DROPDOWN",
+        "Display": "Evaluation Method",
+        "Lists": [
+          "Volume",
+          "Share"
+        ]
+      },
+      {
+        "CellLink": "Inputs!modelindex",
+        "Constraint": "text",
+        "Val": "Parametric",
+        "Key": "modelindex",
+        "Display": "Calculation Model",
+        "Description": "This selection chooses whether results are shown from the Parametric Business Case or the Business Case. IM Simple and Accretive / Defensive Results at the Project Level, and all results shown at Program and higher levels determined by this choice.",
+        "Units": "",
+        "Type": "DROPDOWN",
+        "Lists": [
+          "Parametric",
+          "Business Case"
+        ]
+      },
+      {
+        "Description": "If future Revenue is higher than Basis Year (prior year actual), then enter that % growth here.  Value must be directly attributable to the project through increased hectares, volume and/or price.  Calculate accretive percentage from Basis Year using 5th year of commercialization (L+4) or average of next 5 years (whatever makes the most sense).",
+        "Val": 0,
+        "Constraint": "double",
+        "CellLink": "Inputs!accretive",
+        "Key": "accretive",
+        "Units": "decimal fraction",
+        "Type": "SCALAR",
+        "Display": "Accretive Revenue"
+      },
+      {
+        "Val": "",
+        "Constraint": "string",
+        "CellLink": "Inputs!accretiveexp",
+        "Key": "accretiveexp",
+        "Units": "text",
+        "Type": "SCALAR",
+        "Display": "Accretive Revenue Explanation"
+      },
+      {
+        "CellLink": "Inputs!tamQA",
+        "Constraint": "double",
+        "Val": 0,
+        "Key": "tamQA",
+        "Display": "Market Treated Area (Share Method)",
+        "Options": {
+          "minimumFractionDigits": 1,
+          "maximumFractionDigits": 3
+        },
+        "Units": "thousand ha",
+        "Description": "Area treated in Share Method - not used in Volume Method",
+        "Type": "SCALAR"
+      },
+      {
+        "CellLink": "Inputs!peakMarketShare",
+        "Constraint": "double",
+        "Val": [
+          0,
+          0,
+          0
+        ],
+        "Key": "peakMarketShare",
+        "Display": "Treated Area Market Share (Share Method)",
+        "Options": {
+          "style": "percent",
+          "minimumFractionDigits": 1,
+          "maximumFractionDigits": 1
+        },
+        "Units": "%",
+        "Description": "Market Share at Maturity in Share Method - not used in Volume Method",
+        "Type": "DISTRIBUTION"
+      },
+      {
+        "CellLink": "Inputs!volumeuos",
+        "Constraint": "double",
+        "Val": [
+          0,
+          0,
+          0
+        ],
+        "Key": "volumeuos",
+        "Display": "Volume (Volume Method)",
+        "Options": {
+          "minimumFractionDigits": 1,
+          "maximumFractionDigits": 3
+        },
+        "Units": "thousand UOS",
+        "Description": "Volume UOS in Volume Method",
+        "Type": "DISTRIBUTION"
+      },
+      {
+        "CellLink": "Inputs!penetration",
+        "Constraint": "double",
+        "Val": 0,
+        "Key": "penetration",
+        "Display": "Rate per ha (Share Method)",
+        "Options": {
+          "minimumFractionDigits": 1,
+          "maximumFractionDigits": 3
+        },
+        "Units": "UOS/ha",
+        "Description": "Usage Rate in Share Method - not used in Volume Method",
+        "Type": "SCALAR"
+      },
+      {
+        "CellLink": "Inputs!projectStartDate",
+        "Constraint": "date",
+        "Val": "Jan 2024",
+        "Key": "projectStartDate",
+        "Display": "Project Start Date",
+        "Units": "date month-years",
+        "Type": "DATE",
+        "Description": "Project Start Date - start of Phase I Development"
+      },
+      {
+        "CellLink": "Inputs!rampDuration",
+        "Constraint": "double",
+        "Val": [
+          0,
+          0,
+          0
+        ],
+        "Key": "rampDuration",
+        "Description": "Time in years from the product launch into production until product reaches market maturity",
+        "Display": "Production Ramp Duration",
+        "Options": {
+          "style": "unit",
+          "unit": "year",
+          "unitDisplay": "long",
+          "minimumFractionDigits": 1,
+          "maximumFractionDigits": 2
+        },
+        "Units": "years",
+        "Type": "DISTRIBUTION"
+      },
+      {
+        "CellLink": "Inputs!inMarketDuration",
+        "Constraint": "double",
+        "Val": [
+          0,
+          0,
+          0
+        ],
+        "Key": "inMarketDuration",
+        "Display": "Duration of In-Market Maturity",
+        "Options": {
+          "style": "unit",
+          "unit": "year",
+          "unitDisplay": "long",
+          "minimumFractionDigits": 1,
+          "maximumFractionDigits": 2
+        },
+        "Units": "years",
+        "Description": "Time from the beginning of market maturity (end of production ramp) until start of production ramp down.",
+        "Type": "DISTRIBUTION"
+      },
+      {
+        "CellLink": "Inputs!rampDownDuration",
+        "Constraint": "double",
+        "Val": [
+          0,
+          0,
+          0
+        ],
+        "Key": "rampDownDuration",
+        "Display": "Production Ramp Down Duration",
+        "Options": {
+          "style": "unit",
+          "unit": "year",
+          "unitDisplay": "long",
+          "minimumFractionDigits": 1,
+          "maximumFractionDigits": 2
+        },
+        "Units": "years",
+        "Description": "Time for production decline from market maturity until end-of-life (EOL)",
+        "Type": "DISTRIBUTION"
+      },
+      {
+        "Description": "Can we do it? Where are we on Solutions/Technology?",
+        "Val": 0,
+        "Min": 0,
+        "Max": 6,
+        "Constraint": "integer",
+        "CellLink": "Maturity!techMaturity",
+        "Key": "techMaturity",
+        "Increment": 1,
+        "Units": "point",
+        "Type": "ANCHOREDSCALE",
+        "Display": "Solutions /Technology",
+        "Anchors": [
+          {
+            "Text": "Rays",
+            "Legend": "Rays",
+            "Point": 0
+          },
+          {
+            "Text": "Is it feasible? Proof of concept has been explored",
+            "Legend": "Exploration",
+            "Point": 1
+          },
+          {
+            "Text": "Feasibility of prototype provides data that supports technology approach",
+            "Legend": "Incubate",
+            "Point": 2
+          },
+          {
+            "Text": "Technology Approach has been confirmed utilizing minimum viable product",
+            "Legend": "MVP",
+            "Point": 3
+          },
+          {
+            "Text": "Meets consumer price and  performance targets that satisfy addressable market",
+            "Legend": "IMT",
+            "Point": 4
+          },
+          {
+            "Text": "Product delivers on key MVP assumptions",
+            "Legend": "Commercialization",
+            "Point": 5
+          },
+          {
+            "Text": "Delivers on all attributes at scale",
+            "Legend": "Ramp",
+            "Point": 6
+          }
+        ]
+      },
+      {
+        "Description": "Does anybody care? Where are we on Customer/Market?",
+        "Val": 0,
+        "Min": 0,
+        "Max": 6,
+        "Constraint": "integer",
+        "CellLink": "Maturity!marketMaturity",
+        "Key": "marketMaturity",
+        "Increment": 1,
+        "Units": "point",
+        "Type": "ANCHOREDSCALE",
+        "Display": "Customer /Market",
+        "Anchors": [
+          {
+            "Text": "Rays",
+            "Legend": "Rays",
+            "Point": 0
+          },
+          {
+            "Text": "Is there a Market Need? Secondary research supports market need and Gap’s.",
+            "Legend": "Exploration",
+            "Point": 1
+          },
+          {
+            "Text": "Primary Research with addressable market confirms insights and claims to  supports value and product proposition.",
+            "Legend": "Incubate",
+            "Point": 2
+          },
+          {
+            "Text": "Primary research with  addressable market shows high willingness to pay, value proposition agreement with large enough market interest.",
+            "Legend": "MVP",
+            "Point": 3
+          },
+          {
+            "Text": "Addressable market purchase at designated price /meet KPI for market adoption test",
+            "Legend": "IMT",
+            "Point": 4
+          },
+          {
+            "Text": "Delights customers and doctors on MVP assumptions",
+            "Legend": "Commercialzation",
+            "Point": 5
+          },
+          {
+            "Text": "Customers delighted with whole product",
+            "Legend": "Ramp",
+            "Point": 6
+          }
+        ]
+      },
+      {
+        "Description": "Should we do it? Where are we on Economic/Strategic?",
+        "Val": 0,
+        "Min": 0,
+        "Max": 6,
+        "Constraint": "integer",
+        "CellLink": "Maturity!econMaturity",
+        "Key": "econMaturity",
+        "Increment": 1,
+        "Units": "point",
+        "Type": "ANCHOREDSCALE",
+        "Display": "Economic /Strategic",
+        "Anchors": [
+          {
+            "Text": "Rays",
+            "Legend": "Rays",
+            "Point": 0
+          },
+          {
+            "Text": "Is the Market Opportunity Big Enough? Fit to existing or new strategy? Addressable market is big enough for product consideration.",
+            "Legend": "Exploration",
+            "Point": 1
+          },
+          {
+            "Text": "Formulate clear hypotheses about channel, positioning, partners, pricing, estimated COGs, and de-risk initial business case.",
+            "Legend": "Incubate",
+            "Point": 2
+          },
+          {
+            "Text": "Proof points on value proposition and feasibility completed:  validation of channel, positioning, partners, pricing, refined business case.",
+            "Legend": "MVP",
+            "Point": 3
+          },
+          {
+            "Text": "Business case and consumer approach validated by in-use data. Proof delivered on the value of the product.",
+            "Legend": "IMT",
+            "Point": 4
+          },
+          {
+            "Text": "Proof points on path to profitability completed: in-use Data validates business case. Recognized in AOP/ Revenue achieved.",
+            "Legend": "Commercialization",
+            "Point": 5
+          },
+          {
+            "Text": "Proof points on scalability completed: making Money in accordance with business case.",
+            "Legend": "Ramp",
+            "Point": 6
+          }
+        ]
+      },
+      {
+        "Description": "Organizational/Partnerships\nWho does it?",
+        "Val": 4,
+        "Min": 0,
+        "Max": 6,
+        "Constraint": "integer",
+        "CellLink": "Maturity!orgMaturity",
+        "Key": "orgMaturity",
+        "Increment": 1,
+        "Units": "point",
+        "Type": "ANCHOREDSCALE",
+        "Display": "Organizational / Partnerships",
+        "Anchors": [
+          {
+            "Text": "Rays",
+            "Legend": "Rays",
+            "Point": 0
+          },
+          {
+            "Text": "Committed innovator emerges. Identify candidate partners/organizations to deliver all capabilities",
+            "Legend": "Exploration",
+            "Point": 1
+          },
+          {
+            "Text": "Preliminary discussions with selected provider/partners to cover required gaps (Memorandium of Understanding in place)",
+            "Legend": "Incubate",
+            "Point": 2
+          },
+          {
+            "Text": "Preliminary agreements with all capability providers and Letter of Intent are signed/in process.",
+            "Legend": "MVP",
+            "Point": 3
+          },
+          {
+            "Text": "Working relationships and legal/service level agreements established for joint development (JDA)",
+            "Legend": "IMT",
+            "Point": 4
+          },
+          {
+            "Text": "P&L responsibility assigned for the newly innovated business. Production level definitive agreements. ",
+            "Legend": "Commercialization",
+            "Point": 5
+          },
+          {
+            "Text": "All players receiving expected benefits. Secondary partners are established.",
+            "Legend": "Ramp",
+            "Point": 6
+          }
+        ]
+      },
+      {
+        "Description": "",
+        "Val": [],
+        "Constraint": "double",
+        "CellLink": "Plan!planInput",
+        "Key": "planInput",
+        "Inherited": false,
+        "Units": "",
+        "Type": "TABLE",
+        "Display": "Plan Table"
+      },
+      {
+        "CellLink": "ProbabilityMatrix!technology",
+        "Constraint": "integer",
+        "Val": 1,
+        "Max": 6,
+        "Min": 1,
+        "Increment": 1,
+        "Key": "technology",
+        "Display": "Technology Maturity Level",
+        "Description": "",
+        "Type": "TABLESCALE",
+        "Headers": [
+          "Technology",
+          "Keyword",
+          "Probability",
+          "Phase Entrance Req."
+        ],
+        "Rows": [
+          [
+            "Requires invention or new capabilities",
+            "Speculative",
+            "35%",
+            "Phase I"
+          ],
+          [
+            "Approach unknown or integration required, but within theoretical parameters",
+            "Identified",
+            "50%",
+            ""
+          ],
+          [
+            "Major challenges, known approach",
+            "Researched",
+            "75%",
+            "Phase II"
+          ],
+          [
+            "Significant change needed In an area of strength",
+            "Demonstrated",
+            "85%",
+            ""
+          ],
+          [
+            "Small Tweak",
+            "Specified",
+            "95%",
+            ""
+          ],
+          [
+            "Product works as desired",
+            "Productized",
+            "100%",
+            "Phase III"
+          ]
+        ]
+      },
+      {
+        "CellLink": "ProbabilityMatrix!valueProp",
+        "Constraint": "integer",
+        "Val": 1,
+        "Max": 6,
+        "Min": 1,
+        "Increment": 1,
+        "Key": "valueProp",
+        "Description": "High WTP by Decision Maker, solves a major unmet need, we can defend our positon & reach customer",
+        "Display": "VALUE PROPOSITION",
+        "Type": "TABLESCALE",
+        "Headers": [
+          "Value Proposition",
+          "Keyword",
+          "Probability",
+          "Phase Entrance Req."
+        ],
+        "Rows": [
+          [
+            "Vague idea about value to customer",
+            "Speculative",
+            "35%",
+            "Phase I"
+          ],
+          [
+            "Secondary evidence that there is a major problem",
+            "Identified",
+            "50%",
+            ""
+          ],
+          [
+            "Known issues for known customers",
+            "Researched",
+            "75%",
+            "Phase II"
+          ],
+          [
+            "Designers at major customer evaluating",
+            "Demonstrated",
+            "85%",
+            "Phase III"
+          ],
+          [
+            "Major customer betting on this for product success",
+            "Specified",
+            "95%",
+            ""
+          ],
+          [
+            "Lead Customer(s) purchasing at reasonable margin",
+            "Productized",
+            "100%",
+            ""
+          ]
+        ]
+      },
+      {
+        "CellLink": "ProbabilityMatrix!manufacturing",
+        "Constraint": "integer",
+        "Val": 1,
+        "Max": 6,
+        "Min": 1,
+        "Increment": 1,
+        "Key": "manufacturing",
+        "Display": "SCALE UP",
+        "Description": "We can deliver at cost and yield (cpk), including suppy chain",
+        "Type": "TABLESCALE",
+        "Headers": [
+          "Manufacturing/Scale Up",
+          "Keyword",
+          "Probability",
+          "Phase Entrance Req."
+        ],
+        "Rows": [
+          [
+            "Speculative/Unknown",
+            "Speculative",
+            "35%",
+            "Phase I"
+          ],
+          [
+            "New process with significant new areas",
+            "Identified",
+            "50%",
+            "Phase II"
+          ],
+          [
+            "New process in area of strength",
+            "Researched",
+            "75%",
+            ""
+          ],
+          [
+            "Small step from existing process",
+            "Demonstrated",
+            "85%",
+            ""
+          ],
+          [
+            "Works in existing processes",
+            "Specified",
+            "95%",
+            "Phase III"
+          ],
+          [
+            "Productized - Running at acceptable yields, Cpk's, costs",
+            "Productized",
+            "100%",
+            ""
+          ]
+        ]
+      },
+      {
+        "Description": "",
+        "Val": [],
+        "Constraint": "double",
+        "CellLink": "ProbabilityMatrix!levelProbabilities",
+        "Key": "levelProbabilities",
+        "Inherited": true,
+        "Units": "",
+        "Type": "TABLE",
+        "Display": "Level Probabilities"
+      },
+      {
+        "Description": "Local currency to use for inputs",
+        "Constraint": "",
+        "Val": "USD",
+        "CellLink": "Inputs!localCurrency",
+        "Key": "localCurrency",
+        "Units": "",
+        "Type": "DATABASE_DROPDOWN",
+        "Display": "Local Currency",
+        "Parameters": {
+          "Database": "Exchange Rate",
+          "IdentifierCol": "Currency",
+          "SendBack": [
+            {
+              "InputKey": "exRateTable",
+              "Type": "TABLE",
+              "ReferenceCol": [
+                "2024",
+                "2025",
+                "2026",
+                "2027",
+                "2028",
+                "2029",
+                "2030",
+                "2031",
+                "2032",
+                "2033",
+                "2034",
+                "2035",
+                "2036",
+                "2037",
+                "2038",
+                "2039",
+                "2040"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "Description": "Formulation PC Code for retrieving Manufacturing Costs",
+        "Constraint": "",
+        "Val": "-",
+        "CellLink": "Inputs!pCCode",
+        "Key": "pCCode",
+        "Units": "",
+        "Type": "DATABASE_DROPDOWN",
+        "Display": "PC Code",
+        "Parameters": {
+          "Database": "PC Code",
+          "IdentifierCol": "PCCode",
+          "SendBack": [
+            {
+              "InputKey": "COGS_database",
+              "Type": "TABLE",
+              "ReferenceCol": [
+                "ConversionRatio",
+                "2018",
+                "2019",
+                "2020",
+                "2021",
+                "2022",
+                "2023",
+                "2024",
+                "2025",
+                "2026",
+                "2027",
+                "2028",
+                "2029",
+                "2030",
+                "2031",
+                "2032",
+                "2033",
+                "2034"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "CellLink": "ProbabilityMatrix!technologyPhase1Req",
+        "Constraint": "string",
+        "Val": "Speculative",
+        "Key": "technologyPhase1Req",
+        "Display": "Technology Phase 1 Min. Requirement",
+        "Description": "Set minimum phase requirement for Technology in Phase 1",
+        "Type": "DROPDOWN",
+        "Lists": [
+          "Speculative",
+          "Identified",
+          "Researched",
+          "Demonstrated",
+          "Specified",
+          "Productized"
+        ],
+        "Inherited": true
+      },
+      {
+        "CellLink": "ProbabilityMatrix!technologyPhase2Req",
+        "Constraint": "string",
+        "Val": "Researched",
+        "Key": "technologyPhase2Req",
+        "Display": "Technology Phase 2 Min. Requirement",
+        "Description": "Set minimum phase requirement for Technology in Phase 2",
+        "Type": "DROPDOWN",
+        "Lists": [
+          "Speculative",
+          "Identified",
+          "Researched",
+          "Demonstrated",
+          "Specified",
+          "Productized"
+        ],
+        "Inherited": true
+      },
+      {
+        "CellLink": "ProbabilityMatrix!technologyPhase3Req",
+        "Constraint": "string",
+        "Val": "Productized",
+        "Key": "technologyPhase3Req",
+        "Display": "Technology Phase 3 Min. Requirement",
+        "Description": "Set minimum phase requirement for Technology in Phase 3",
+        "Type": "DROPDOWN",
+        "Lists": [
+          "Speculative",
+          "Identified",
+          "Researched",
+          "Demonstrated",
+          "Specified",
+          "Productized"
+        ],
+        "Inherited": true
+      },
+      {
+        "CellLink": "ProbabilityMatrix!vpPhase1Req",
+        "Constraint": "string",
+        "Val": "Speculative",
+        "Key": "vpPhase1Req",
+        "Display": "Value Proposition Phase 1 Min. Requirement",
+        "Description": "Set minimum phase requirement for Value Proposition in Phase 1",
+        "Type": "DROPDOWN",
+        "Lists": [
+          "Speculative",
+          "Identified",
+          "Researched",
+          "Demonstrated",
+          "Specified",
+          "Productized"
+        ],
+        "Inherited": true
+      },
+      {
+        "CellLink": "ProbabilityMatrix!vpPhase2Req",
+        "Constraint": "string",
+        "Val": "Researched",
+        "Key": "vpPhase2Req",
+        "Display": "Value Proposition Phase 2 Min. Requirement",
+        "Description": "Set minimum phase requirement for Value Proposition in Phase 2",
+        "Type": "DROPDOWN",
+        "Lists": [
+          "Speculative",
+          "Identified",
+          "Researched",
+          "Demonstrated",
+          "Specified",
+          "Productized"
+        ],
+        "Inherited": true
+      },
+      {
+        "CellLink": "ProbabilityMatrix!vpPhase3Req",
+        "Constraint": "string",
+        "Val": "Demonstrated",
+        "Key": "vpPhase3Req",
+        "Display": "Value Proposition Phase 3 Min. Requirement",
+        "Description": "Set minimum phase requirement for Value Proposition in Phase 3",
+        "Type": "DROPDOWN",
+        "Lists": [
+          "Speculative",
+          "Identified",
+          "Researched",
+          "Demonstrated",
+          "Specified",
+          "Productized"
+        ],
+        "Inherited": true
+      },
+      {
+        "CellLink": "ProbabilityMatrix!manufacturingPhase1Req",
+        "Constraint": "string",
+        "Val": "Speculative",
+        "Key": "manufacturingPhase1Req",
+        "Display": "Manufacturing Phase 1 Min. Requirement",
+        "Description": "Set minimum phase requirement for Manufacturing in Phase 1",
+        "Type": "DROPDOWN",
+        "Lists": [
+          "Speculative",
+          "Identified",
+          "Researched",
+          "Demonstrated",
+          "Specified",
+          "Productized"
+        ],
+        "Inherited": true
+      },
+      {
+        "CellLink": "ProbabilityMatrix!manufacturingPhase2Req",
+        "Constraint": "string",
+        "Val": "Identified",
+        "Key": "manufacturingPhase2Req",
+        "Display": "Manufacturing Phase 2 Min. Requirement",
+        "Description": "Set minimum phase requirement for Manufacturing in Phase 2",
+        "Type": "DROPDOWN",
+        "Lists": [
+          "Speculative",
+          "Identified",
+          "Researched",
+          "Demonstrated",
+          "Specified",
+          "Productized"
+        ],
+        "Inherited": true
+      },
+      {
+        "CellLink": "ProbabilityMatrix!manufacturingPhase3Req",
+        "Constraint": "string",
+        "Val": "Specified",
+        "Key": "manufacturingPhase3Req",
+        "Display": "Manufacturing Phase 3 Min. Requirement",
+        "Description": "Set minimum phase requirement for Manufacturing in Phase 3",
+        "Type": "DROPDOWN",
+        "Lists": [
+          "Speculative",
+          "Identified",
+          "Researched",
+          "Demonstrated",
+          "Specified",
+          "Productized"
+        ],
+        "Inherited": true
+      },
+      {
+        "Description": "",
+        "Val": [],
+        "Constraint": "double",
+        "CellLink": "Development!devInputs",
+        "Key": "devInputs",
+        "Inherited": false,
+        "Units": "",
+        "Type": "TABLE",
+        "Display": "Development Inputs"
+      }
+    ],
+    "Outputs": [
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!npvOperatingProfit",
+        "Key": "npvOperatingProfit",
+        "Display": "NPV Operating Profit",
+        "Units": "million dollars"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!expectedProjectValue",
+        "Key": "expectedProjectValue",
+        "Display": "Expected Value",
+        "Units": "million dollars",
+        "UsePostProcessingOutputs": true
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!expectedProjectCost",
+        "Key": "expectedProjectCost",
+        "Display": "Expected  Development Costs",
+        "Units": "million dollars",
+        "UsePostProcessingOutputs": true
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!pOverallSuccess",
+        "Key": "pOverallSuccess",
+        "Display": "Overall Probability of Success",
+        "Units": "decimal fraction"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Summary!swing",
+        "Key": "swing",
+        "Display": "Swing of NPV Given Success",
+        "Units": "million dollars",
+        "UsePostProcessingOutputs": true
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!pFailPhase1",
+        "Key": "pFailPhase1",
+        "Display": "Phase I Probability of Failure",
+        "Units": "decimal fraction"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!pFailPhase2",
+        "Key": "pFailPhase2",
+        "Display": "Phase II Probability of Failure",
+        "Units": "decimal fraction"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!pFailPhase3",
+        "Key": "pFailPhase3",
+        "Display": "Phase III Probability of Failure",
+        "Units": "decimal fracton"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!cumeCostPhase1",
+        "Key": "cumeCostPhase1",
+        "Display": "Phase I Cumulative Cost",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!cumeCostPhase2",
+        "Key": "cumeCostPhase2",
+        "Display": "Phase II Cumulative Cost",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!cumeCostPhase3",
+        "Key": "cumeCostPhase3",
+        "Display": "Phase III Cumulative Cost",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!grossMarginBaseYearPlus5",
+        "Key": "grossMarginBaseYearPlus5",
+        "Display": "Gross Margin (Base Year + 5)",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!grossMarginBaseYearPlus10",
+        "Key": "grossMarginBaseYearPlus10",
+        "Display": "Gross Margin (Base Year + 10)",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!revCostPhase1",
+        "Key": "revCostPhase1",
+        "Display": "Revenue Cost Phase 1",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!revCostPhase2",
+        "Key": "revCostPhase2",
+        "Display": "Revenue Cost Phase 2",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!revCostPhase3",
+        "Key": "revCostPhase3",
+        "Display": "Revenue Cost Phase 3",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!grossMarginBaseYearPlus3",
+        "Key": "grossMarginBaseYearPlus3",
+        "Display": "Gross Margin (Base Year +3)",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!grossRevenueBaseYearPlus10",
+        "Key": "grossRevenueBaseYearPlus10",
+        "Display": "Gross Revenue (Base Year +10)",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!grossRevenueBaseYearPlus3",
+        "Key": "grossRevenueBaseYearPlus3",
+        "Display": "Gross Revenue (Base Year +3)",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!grossRevenueBaseYearPlus5",
+        "Key": "grossRevenueBaseYearPlus5",
+        "Display": "Gross Revenue (Base Year + 5)",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!devCostBaseYear",
+        "Key": "devCostBaseYear",
+        "Display": "Dev Costs Base Year",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!devCostBaseYearplus1",
+        "Key": "devCostBaseYearplus1",
+        "Display": "Dev Costs Base Year + 1",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!devCostBaseYearplus2",
+        "Key": "devCostBaseYearplus2",
+        "Display": "Dev Costs Base Year + 2",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!devCostBaseYearplus3",
+        "Key": "devCostBaseYearplus3",
+        "Display": "Dev Costs Base Year + 3",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Maturity!techMaturityOut",
+        "Key": "techMaturityOut",
+        "Display": "Solutions/Technology"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Maturity!marketMaturityOut",
+        "Key": "marketMaturityOut",
+        "Display": "Customer/Market"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Maturity!econMaturityOut",
+        "Key": "econMaturityOut",
+        "Display": "Economic/Strategic"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Maturity!orgMaturityOut",
+        "Key": "orgMaturityOut",
+        "Display": "Organizational/Partnerships"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Maturity!geoAverageOUt",
+        "Key": "geoAverageOUt",
+        "Display": "Maturity Index"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Summary!upside",
+        "Key": "upside",
+        "Display": "Upside",
+        "Units": "$M",
+        "UsePostProcessingOutputs": true
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "FancyTree!ValueGIvenSuccess",
+        "Key": "ValueGIvenSuccess",
+        "Display": "Expected Value Given Success",
+        "Units": "$M",
+        "UsePostProcessingOutputs": true
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Tree!medianNPV",
+        "Key": "medianNPV",
+        "Display": "Median NPV",
+        "Units": "$M",
+        "UsePostProcessingOutputs": true
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Outputs!reportBaseYear",
+        "Key": "reportBaseYear",
+        "Display": "Base Year",
+        "Units": "calendar year"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!numRnDFTEBaseYear",
+        "Key": "numRnDFTEBaseYear",
+        "Display": "R&D FTEs - Base Year",
+        "Units": ""
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!numRnDFTEBaseYearPlus1",
+        "Key": "numRnDFTEBaseYearPlus1",
+        "Display": "R&D FTEs - Base Year+1"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!numRnDFTEBaseYearPlus2",
+        "Key": "numRnDFTEBaseYearPlus2",
+        "Display": "R&D FTEs - Base Year+2"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!numMarketingFTEBaseYear",
+        "Key": "numMarketingFTEBaseYear",
+        "Display": "Marketing FTEs - Base Year"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!numMarketingFTEBaseYearPlus1",
+        "Key": "numMarketingFTEBaseYearPlus1",
+        "Display": "Marketing FTEs - Base Year+1"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!numMarketingFTEBaseYearPlus2",
+        "Key": "numMarketingFTEBaseYearPlus2",
+        "Display": "Marketing FTEs - Base Year+2"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!numMfgFTEBaseYear",
+        "Key": "numMfgFTEBaseYear",
+        "Display": "Manufacturing FTEs - Base Year"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!numMfgFTEBaseYearPlus1",
+        "Key": "numMfgFTEBaseYearPlus1",
+        "Display": "Manufacturing FTEs - Base Year+1"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!numMfgFTEBaseYearPlus2",
+        "Key": "numMfgFTEBaseYearPlus2",
+        "Display": "Manufacturing FTEs - Base Year+2"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!phaseCostsBaseYear",
+        "Key": "phaseCostsBaseYear",
+        "Display": "Phase Costs excl. FTEs - Base Year",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!phaseCostsBaseYearPlus1",
+        "Key": "phaseCostsBaseYearPlus1",
+        "Display": "Phase Costs excl. FTEs - Base Year+1",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!phaseCostsBaseYearPlus2",
+        "Key": "phaseCostsBaseYearPlus2",
+        "Display": "Phase Costs excl. FTEs - Base Year+2",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!grossMarginBaseYearPlus20",
+        "Key": "grossMarginBaseYearPlus20",
+        "Display": "Gross Margin (Base Year +20)",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!grossMarginBaseYearPlus25",
+        "Key": "grossMarginBaseYearPlus25",
+        "Display": "Gross Margin (Base Year +25)",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!grossRevenueBaseYearPlus20",
+        "Key": "grossRevenueBaseYearPlus20",
+        "Display": "Gross Revenue (Base Year +20)",
+        "Units": "$M"
+      },
+      {
+        "Type": "SCALAR",
+        "CellLink": "Calculations!grossRevenueBaseYearPlus25",
+        "Key": "grossRevenueBaseYearPlus25",
+        "Display": "Gross Revenue (Base Year +25)",
+        "Units": "$M"
+      },
+      {
+        "Type": "RANGE",
+        "CellLink": "Calculations!MarketShare",
+        "Key": "MarketShare",
+        "Display": "Market Share",
+        "Units": "$M"
+      },
+      {
+        "Type": "RANGE",
+        "CellLink": "Calculations!OperatingProfit",
+        "Key": "OperatingProfit",
+        "Display": "Operating Profit",
+        "Units": "$M"
+      }
+    ]
+  }

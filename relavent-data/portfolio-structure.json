@@ -1,0 +1,392 @@
+{
+    "MENU": [
+      {
+        "ID": "compareUncertainty",
+        "Cluster": "Comparisons",
+        "Display": "Compare Uncertainty",
+        "Command": "COMPARE_UNCERTAINTY",
+        "Context": {
+          "RequiredCommandInNodeTemplate": "TORNADO_DIST"
+        },
+        "Parameters": {
+          "NodeLookup": "TornadoDistOutputs",
+          "MeanLabel": true,
+          "Keys": [
+            "Key",
+            "Summary",
+            "Mean",
+            "Display",
+            "Units"
+          ]
+        },
+        "Visible": true
+      },
+      {
+        "ID": "compareValue",
+        "Cluster": "Comparisons",
+        "Display": "Compare Value",
+        "Command": "COMPARE_VALUE",
+        "Parameters": {
+          "NodeLookup": "Outputs",
+          "Keys": [
+            "npvOperatingProfit"
+          ],
+          "Titles": [
+            "NPV Operating Profit"
+          ],
+          "Units": [
+            "NPV Operating Profit (million dollars)"
+          ],
+          "Total": true
+        },
+        "Visible": true
+      },
+      {
+        "Command": "COMPARE_VALUE",
+        "Cluster": "Comparisons",
+        "Display": "Compare Probabilities",
+        "ID": "CompareProbabilities",
+        "Visible": true,
+        "Parameters": {
+          "Keys": [
+            "pOverallSuccess"
+          ],
+          "Units": [
+            "Overall Probability of Success (decimal fraction)"
+          ],
+          "Titles": [
+            "Overall Probability of Success"
+          ],
+          "NodeLookup": "Outputs",
+          "min": 0,
+          "max": 0,
+          "Total": false
+        }
+      },
+      {
+        "Command": "ADD_TABLES",
+        "Cluster": "Comparisons",
+        "Display": "Summary",
+        "ID": "Summary",
+        "Visible": true,
+        "Parameters": {
+          "Key": "summaryTable",
+          "NodeLookup": "Outputs",
+          "PnL": false,
+          "SpecialAggregationRules": [
+            {
+              "ColHeader": "Launch Date",
+              "RULE": "IGNORE"
+            },
+            {
+              "ColHeader": "Probability of Success",
+              "RULE": "IGNORE"
+            }
+          ],
+          "PrecisionOptions": [
+            0,
+            1,
+            2
+          ],
+          "DefaultPrecision": 2,
+          "Pnl": true
+        }
+      },
+      {
+        "Command": "ADD_TABLES",
+        "Cluster": "Roll-Ups",
+        "Display": "Base Case Financial Report",
+        "ID": "BaseCaseFinancialReport",
+        "Visible": true,
+        "Parameters": {
+          "Key": "baseCaseFinancialSummary",
+          "NodeLookup": "Outputs",
+          "PnL": false,
+          "PrecisionOptions": [
+            0,
+            1,
+            2
+          ],
+          "DefaultPrecision": 2,
+          "Pnl": true
+        }
+      },
+      {
+        "Command": "ADD_TABLES",
+        "Cluster": "Roll-Ups",
+        "Display": "Probability-Adjusted Financial Report",
+        "ID": "Probability-AdjustedFinancialReport",
+        "Visible": true,
+        "Parameters": {
+          "Key": "ProbabilityWeightedFinancialSummary",
+          "NodeLookup": "Outputs",
+          "PnL": false,
+          "PrecisionOptions": [
+            0,
+            1,
+            2
+          ],
+          "DefaultPrecision": 2,
+          "Pnl": true
+        }
+      },
+      {
+        "Command": "ADD_TABLES",
+        "Cluster": "Roll-Ups",
+        "Display": "Resources By Year",
+        "ID": "ResourcesByYear",
+        "Visible": true,
+        "Parameters": {
+          "Key": "DevResourcesByYear",
+          "NodeLookup": "Outputs",
+          "PnL": false,
+          "PrecisionOptions": [
+            0,
+            1,
+            2
+          ],
+          "DefaultPrecision": 2
+        }
+      },
+      {
+        "Command": "BUBBLE_CHART",
+        "Cluster": "Optimization",
+        "ID": "bubbleChart",
+        "Parameters": {
+          "Sets": [
+            {
+              "radialDivider": [
+                3.5,
+                6.5
+              ],
+              "radialLegends": [
+                "Core",
+                "Adjacent",
+                "Transformational"
+              ],
+              "x": "Inputs['technologyCAN']",
+              "xTitle": "Technology",
+              "y": "Inputs['MarketCAN']",
+              "yTitle": "Market",
+              "bubbleSize": "Outputs['devCostBaseYear']",
+              "jitter": 0.33,
+              "xticks": [
+                3.5,
+                6.5
+              ],
+              "yticks": [
+                3.5,
+                6.5
+              ],
+              "xscale": [
+                0.5,
+                9.5
+              ],
+              "yscale": [
+                0.5,
+                9.5
+              ],
+              "name": "Development Cost (Base Year)"
+            },
+            {
+              "radialDivider": [
+                3.5,
+                6.5
+              ],
+              "radialLegends": [
+                "Core",
+                "Adjacent",
+                "Transformational"
+              ],
+              "x": "Inputs['technologyCAN']",
+              "xTitle": "Technology",
+              "y": "Inputs['MarketCAN']",
+              "yTitle": "Market",
+              "bubbleSize": "Outputs['devCostBaseYearplus1']",
+              "jitter": 0.33,
+              "xticks": [
+                3.5,
+                6.5
+              ],
+              "yticks": [
+                3.5,
+                6.5
+              ],
+              "xscale": [
+                0.5,
+                9.5
+              ],
+              "yscale": [
+                0.5,
+                9.5
+              ],
+              "name": "Development Cost (Base Year + 1)"
+            },
+            {
+              "radialDivider": [
+                3.5,
+                6.5
+              ],
+              "radialLegends": [
+                "Core",
+                "Adjacent",
+                "Transformational"
+              ],
+              "x": "Inputs['technologyCAN']",
+              "xTitle": "Technology",
+              "y": "Inputs['MarketCAN']",
+              "yTitle": "Market",
+              "bubbleSize": "Outputs['deveCostBaseYearplus2']",
+              "jitter": 0.33,
+              "xticks": [
+                3.5,
+                6.5
+              ],
+              "yticks": [
+                3.5,
+                6.5
+              ],
+              "xscale": [
+                0.5,
+                9.5
+              ],
+              "yscale": [
+                0.5,
+                9.5
+              ],
+              "name": "Development Cost (Base Year + 2)"
+            }
+          ]
+        },
+        "Display": "Adjacency Matrix"
+      },
+      {
+        "Command": "INNOVATION_SCREEN",
+        "Cluster": "Optimization",
+        "Display": "Innovation Screen",
+        "ID": "InnovationScreen",
+        "Visible": true,
+        "Parameters": {
+          "Sets": [
+            {
+              "x": "Outputs['npvOperatingProfit']",
+              "xTitle": "NPV Operating Profit (million dollars)",
+              "y": "Outputs['pOverallSuccess']",
+              "yTitle": "Overall Probability of Succes (decimal fraction)",
+              "VerticalCutoff": 50,
+              "name": "Innovation Screen1"
+            }
+          ]
+        }
+      },
+      {
+        "Command": "CFO_CHART",
+        "Cluster": "Optimization",
+        "Display": "CFO Chart",
+        "ID": "CFOChart",
+        "Visible": true,
+        "Parameters": {
+          "Sets": [
+            {
+              "AverageCost": "Outputs['expectedProjectCost']",
+              "xTitle": "Expected Development Costs (million dollars)",
+              "AverageValueMinusCost": "Outputs['expectedProjectValue']",
+              "yTitle": "Expected Value (million dollars)",
+              "name": "CFOChart1"
+            }
+          ]
+        }
+      },
+      {
+        "Visible": true,
+        "Command": "GOAL_ANALYSIS",
+        "Cluster": "Optimization",
+        "Display": "Revenue Goal Analysis",
+        "Parameters": {
+          "Source": "GrossMargin_RevenueFullDistribution",
+          "Representation": "Curve",
+          "RollupKeys": [
+            "grossMarginBaseYearPlus5",
+            "grossMarginBaseYearPlus10",
+            "grossRevenueBaseYearPlus3",
+            "grossRevenueBaseYearPlus5",
+            "grossRevenueBaseYearPlus10"
+          ],
+          "MVSType": "MVSFromFittedPoints"
+        },
+        "ID": "RevenueGoalAnalysis"
+      },
+      {
+        "Command": "SCATTER_PLOT",
+        "Cluster": "Analysis",
+        "Display": "Swing vs Median NPV",
+        "ID": "SwingvsValue",
+        "Visible": true,
+        "Parameters": {
+          "Sets": [
+            {
+              "x": "Outputs['medianNPV']",
+              "y": "Outputs['swing']",
+              "xTitle": "Median NPV (million dollars)",
+              "yTitle": "Swing of NPV Given Success (million dollars)",
+              "name": "Swing vs Value"
+            }
+          ],
+          "SameScale": true
+        }
+      },
+      {
+        "Command": "PORTFOLIO_UNCERTAINTY",
+        "Cluster": "Analysis",
+        "Display": "NPV Full Distribution",
+        "ID": "NPVFullDistribution",
+        "Visible": true,
+        "Parameters": {
+          "Source": "NPVFullDistribution",
+          "MVSType": "MVSFromFittedPoints",
+          "RollupKeys": [
+            "npvOperatingProfit"
+          ],
+          "PortfolioUncExplanation": "",
+          "Representation": "Curve"
+        }
+      },
+      {
+        "Command": "PORTFOLIO_UNCERTAINTY",
+        "Cluster": "Analysis",
+        "Display": "Gross Margin/Revenue Full Distribution",
+        "ID": "GrossMargin_RevenueFullDistribution",
+        "Visible": true,
+        "Parameters": {
+          "Source": "GrossMargin_RevenueFullDistribution",
+          "MVSType": "MVSFromFittedPoints",
+          "RollupKeys": [
+            "grossMarginBaseYearPlus5",
+            "grossMarginBaseYearPlus10",
+            "grossMarginBaseYearPlus3",
+            "grossRevenueBaseYearPlus3",
+            "grossRevenueBaseYearPlus5",
+            "grossRevenueBaseYearPlus10"
+          ],
+          "PortfolioUncExplanation": "",
+          "Representation": "Curve"
+        }
+      },
+      {
+        "Command": "PORTFOLIO_UNCERTAINTY",
+        "Display": "NPV Full Distribution Given Success",
+        "ID": "NPVFullDistributionGivenSuccess",
+        "Visible": true,
+        "Parameters": {
+          "Source": "NPVFullDistributionGivenSuccess",
+          "MVSType": "MVSFromFittedPoints",
+          "RollupKeys": [
+            "npvOperatingProfit"
+          ],
+          "PortfolioUncExplanation": "",
+          "Representation": "Curve"
+        }
+      }
+    ],
+    "ID": "QaAutomationDemo2021MakeSellMatureAssessment40Year"
+  }
