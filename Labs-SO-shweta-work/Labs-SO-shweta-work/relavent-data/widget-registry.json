@@ -1,0 +1,2543 @@
+{
+  "widgets": [
+    {
+      "command": "ABILITY_TO_LAUNCH",
+      "latestId": "ABILITY_TO_LAUNCH",
+      "latestDisplay": "Issue Vetting",
+      "visible": true,
+      "exampleCount": 2,
+      "createdAt": "2026-04-13T05:12:06.850Z",
+      "updatedAt": "2026-04-15T07:35:05.337Z",
+      "fields": [
+        {
+          "path": "Cluster",
+          "name": "Cluster",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Opportunity Size"
+          ],
+          "source": "top-level",
+          "seenCount": 2,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-15T07:35:05.338Z",
+          "status": "stable"
+        },
+        {
+          "path": "DataSource",
+          "name": "DataSource",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-15T07:35:05.337Z",
+          "updatedAt": "2026-04-15T07:35:05.337Z",
+          "status": "new"
+        },
+        {
+          "path": "DataSource.Key",
+          "name": "Key",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "launch_readiness_score"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-15T07:35:05.337Z",
+          "updatedAt": "2026-04-15T07:35:05.337Z",
+          "status": "new"
+        },
+        {
+          "path": "DataSource.RefreshInterval",
+          "name": "RefreshInterval",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Daily"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-15T07:35:05.337Z",
+          "updatedAt": "2026-04-15T07:35:05.337Z",
+          "status": "new"
+        },
+        {
+          "path": "DataSource.Type",
+          "name": "Type",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "SurveyData"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-15T07:35:05.337Z",
+          "updatedAt": "2026-04-15T07:35:05.337Z",
+          "status": "new"
+        },
+        {
+          "path": "Description",
+          "name": "Description",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Evaluates the organizational and technical readiness to bring the project to market."
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-15T07:35:05.337Z",
+          "updatedAt": "2026-04-15T07:35:05.337Z",
+          "status": "new"
+        },
+        {
+          "path": "Display",
+          "name": "Display",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Issue Vetting"
+          ],
+          "source": "top-level",
+          "seenCount": 2,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-15T07:35:05.338Z",
+          "status": "stable"
+        },
+        {
+          "path": "ID",
+          "name": "ID",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "ABILITY_TO_LAUNCH"
+          ],
+          "source": "top-level",
+          "seenCount": 2,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-15T07:35:05.338Z",
+          "status": "stable"
+        },
+        {
+          "path": "Order",
+          "name": "Order",
+          "types": [
+            "integer"
+          ],
+          "examples": [
+            5
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-15T07:35:05.337Z",
+          "updatedAt": "2026-04-15T07:35:05.337Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters",
+          "name": "Parameters",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Style",
+          "name": "Style",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-15T07:35:05.337Z",
+          "updatedAt": "2026-04-15T07:35:05.337Z",
+          "status": "new"
+        },
+        {
+          "path": "Style.Icon",
+          "name": "Icon",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "rocket-launch"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-15T07:35:05.337Z",
+          "updatedAt": "2026-04-15T07:35:05.337Z",
+          "status": "new"
+        },
+        {
+          "path": "Style.Theme",
+          "name": "Theme",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "primary"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-15T07:35:05.337Z",
+          "updatedAt": "2026-04-15T07:35:05.337Z",
+          "status": "new"
+        },
+        {
+          "path": "Style.Width",
+          "name": "Width",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "half"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-15T07:35:05.337Z",
+          "updatedAt": "2026-04-15T07:35:05.337Z",
+          "status": "new"
+        },
+        {
+          "path": "UsePostProcessingOutputs",
+          "name": "UsePostProcessingOutputs",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "top-level",
+          "seenCount": 2,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-15T07:35:05.338Z",
+          "status": "stable"
+        },
+        {
+          "path": "Version",
+          "name": "Version",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "1.0.4"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-15T07:35:05.337Z",
+          "updatedAt": "2026-04-15T07:35:05.337Z",
+          "status": "new"
+        },
+        {
+          "path": "Visible",
+          "name": "Visible",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false,
+            true
+          ],
+          "source": "top-level",
+          "seenCount": 2,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-15T07:35:05.338Z",
+          "status": "stable"
+        }
+      ],
+      "examples": [
+        {
+          "Command": "ABILITY_TO_LAUNCH",
+          "Cluster": "Opportunity Size",
+          "Display": "Issue Vetting",
+          "ID": "ABILITY_TO_LAUNCH",
+          "UsePostProcessingOutputs": false,
+          "Visible": false,
+          "Parameters": {}
+        },
+        {
+          "Command": "ABILITY_TO_LAUNCH",
+          "Cluster": "Opportunity Size",
+          "Display": "Issue Vetting",
+          "ID": "ABILITY_TO_LAUNCH",
+          "UsePostProcessingOutputs": false,
+          "Visible": true,
+          "Version": "1.0.4",
+          "Order": 5,
+          "Description": "Evaluates the organizational and technical readiness to bring the project to market.",
+          "DataSource": {
+            "Type": "SurveyData",
+            "Key": "launch_readiness_score",
+            "RefreshInterval": "Daily"
+          },
+          "Style": {
+            "Width": "half",
+            "Icon": "rocket-launch",
+            "Theme": "primary"
+          }
+        }
+      ]
+    },
+    {
+      "command": "CRAFT_EXPERIMENT",
+      "latestId": "CRAFT_EXPERIMENT",
+      "latestDisplay": "→ Craft Experiments",
+      "visible": true,
+      "exampleCount": 1,
+      "createdAt": "2026-04-13T05:12:06.850Z",
+      "updatedAt": "2026-04-13T05:12:06.850Z",
+      "fields": [
+        {
+          "path": "Cluster",
+          "name": "Cluster",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Learning Plan"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Display",
+          "name": "Display",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "→ Craft Experiments"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "ID",
+          "name": "ID",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "CRAFT_EXPERIMENT"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters",
+          "name": "Parameters",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.FteKeys",
+          "name": "FteKeys",
+          "types": [
+            "array"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.FteKeys[]",
+          "name": "FteKeys[]",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.FteKeys[].Display",
+          "name": "Display",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "# of FTEs"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.FteKeys[].Key",
+          "name": "Key",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "fteRate"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "UsePostProcessingOutputs",
+          "name": "UsePostProcessingOutputs",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Visible",
+          "name": "Visible",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            true
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        }
+      ],
+      "examples": [
+        {
+          "Command": "CRAFT_EXPERIMENT",
+          "Cluster": "Learning Plan",
+          "Display": "→ Craft Experiments",
+          "ID": "CRAFT_EXPERIMENT",
+          "UsePostProcessingOutputs": false,
+          "Visible": true,
+          "Parameters": {
+            "FteKeys": [
+              {
+                "Key": "fteRate",
+                "Display": "# of FTEs"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "command": "DESCRIPTION",
+      "latestId": "Description",
+      "latestMenuId": "Description",
+      "latestDisplay": "General Background Info",
+      "visible": false,
+      "exampleCount": 1,
+      "createdAt": "2026-04-13T05:12:06.849Z",
+      "updatedAt": "2026-04-13T05:12:06.849Z",
+      "fields": [
+        {
+          "path": "Display",
+          "name": "Display",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "General Background Info"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.849Z",
+          "updatedAt": "2026-04-13T05:12:06.849Z",
+          "status": "new"
+        },
+        {
+          "path": "ID",
+          "name": "ID",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Description"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.849Z",
+          "updatedAt": "2026-04-13T05:12:06.849Z",
+          "status": "new"
+        },
+        {
+          "path": "menuID",
+          "name": "menuID",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Description"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.849Z",
+          "updatedAt": "2026-04-13T05:12:06.849Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters",
+          "name": "Parameters",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.849Z",
+          "updatedAt": "2026-04-13T05:12:06.849Z",
+          "status": "new"
+        },
+        {
+          "path": "Visible",
+          "name": "Visible",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.849Z",
+          "updatedAt": "2026-04-13T05:12:06.849Z",
+          "status": "new"
+        }
+      ],
+      "examples": [
+        {
+          "Command": "DESCRIPTION",
+          "ID": "Description",
+          "menuID": "Description",
+          "Display": "General Background Info",
+          "Parameters": {},
+          "Visible": false
+        }
+      ]
+    },
+    {
+      "command": "DISCOVERY_GRID",
+      "latestId": "DISCOVERY_GRID",
+      "latestDisplay": "Discovery Grid",
+      "visible": true,
+      "exampleCount": 1,
+      "createdAt": "2026-04-13T05:12:06.850Z",
+      "updatedAt": "2026-04-13T05:12:06.850Z",
+      "fields": [
+        {
+          "path": "Cluster",
+          "name": "Cluster",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Learning Plan"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Display",
+          "name": "Display",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Discovery Grid"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "ID",
+          "name": "ID",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "DISCOVERY_GRID"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters",
+          "name": "Parameters",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "UsePostProcessingOutputs",
+          "name": "UsePostProcessingOutputs",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Visible",
+          "name": "Visible",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            true
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        }
+      ],
+      "examples": [
+        {
+          "Command": "DISCOVERY_GRID",
+          "Cluster": "Learning Plan",
+          "Display": "Discovery Grid",
+          "ID": "DISCOVERY_GRID",
+          "UsePostProcessingOutputs": false,
+          "Visible": true,
+          "Parameters": {}
+        }
+      ]
+    },
+    {
+      "command": "IGNORANCE_BOARD",
+      "latestId": "IGNORANCE_BOARD",
+      "latestDisplay": "→ Ignorance Board",
+      "visible": true,
+      "exampleCount": 1,
+      "createdAt": "2026-04-13T05:12:06.850Z",
+      "updatedAt": "2026-04-13T05:12:06.850Z",
+      "fields": [
+        {
+          "path": "Cluster",
+          "name": "Cluster",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Opportunity Assessment"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Display",
+          "name": "Display",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "→ Ignorance Board"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "ID",
+          "name": "ID",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "IGNORANCE_BOARD"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters",
+          "name": "Parameters",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "UsePostProcessingOutputs",
+          "name": "UsePostProcessingOutputs",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Visible",
+          "name": "Visible",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            true
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        }
+      ],
+      "examples": [
+        {
+          "Command": "IGNORANCE_BOARD",
+          "Cluster": "Opportunity Assessment",
+          "Display": "→ Ignorance Board",
+          "ID": "IGNORANCE_BOARD",
+          "UsePostProcessingOutputs": false,
+          "Visible": true,
+          "Parameters": {}
+        }
+      ]
+    },
+    {
+      "command": "IMPACT",
+      "latestId": "IMPACT",
+      "latestDisplay": "→ Impact Board",
+      "visible": true,
+      "exampleCount": 1,
+      "createdAt": "2026-04-13T05:12:06.850Z",
+      "updatedAt": "2026-04-13T05:12:06.850Z",
+      "fields": [
+        {
+          "path": "Cluster",
+          "name": "Cluster",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Impact Assessment"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Display",
+          "name": "Display",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "→ Impact Board"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "ID",
+          "name": "ID",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "IMPACT"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters",
+          "name": "Parameters",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.quantitativeOrQualitative",
+          "name": "quantitativeOrQualitative",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "qualitative"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "UsePostProcessingOutputs",
+          "name": "UsePostProcessingOutputs",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Visible",
+          "name": "Visible",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            true
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        }
+      ],
+      "examples": [
+        {
+          "Command": "IMPACT",
+          "Cluster": "Impact Assessment",
+          "Display": "→ Impact Board",
+          "ID": "IMPACT",
+          "UsePostProcessingOutputs": false,
+          "Visible": true,
+          "Parameters": {
+            "quantitativeOrQualitative": "qualitative"
+          }
+        }
+      ]
+    },
+    {
+      "command": "IMPACT_MAPPING",
+      "latestId": "IMPACT_MAPPING",
+      "latestDisplay": "→ Impact Mapping",
+      "visible": true,
+      "exampleCount": 1,
+      "createdAt": "2026-04-13T05:12:06.850Z",
+      "updatedAt": "2026-04-13T05:12:06.850Z",
+      "fields": [
+        {
+          "path": "Cluster",
+          "name": "Cluster",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Impact Assessment"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Display",
+          "name": "Display",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "→ Impact Mapping"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "ID",
+          "name": "ID",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "IMPACT_MAPPING"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters",
+          "name": "Parameters",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.radioOrCheckbox",
+          "name": "radioOrCheckbox",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "checkbox"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "UsePostProcessingOutputs",
+          "name": "UsePostProcessingOutputs",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Visible",
+          "name": "Visible",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            true
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        }
+      ],
+      "examples": [
+        {
+          "Command": "IMPACT_MAPPING",
+          "Cluster": "Impact Assessment",
+          "Display": "→ Impact Mapping",
+          "ID": "IMPACT_MAPPING",
+          "UsePostProcessingOutputs": false,
+          "Visible": true,
+          "Parameters": {
+            "radioOrCheckbox": "checkbox"
+          }
+        }
+      ]
+    },
+    {
+      "command": "INPUT_SCREEN",
+      "latestId": "ImpactReasoning",
+      "latestDisplay": "→ Upside Reasoning",
+      "visible": true,
+      "exampleCount": 5,
+      "createdAt": "2026-04-11T06:11:48.942Z",
+      "updatedAt": "2026-04-13T05:12:06.850Z",
+      "fields": [
+        {
+          "path": "Cluster",
+          "name": "Cluster",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Opportunity Size",
+            "Evidence of Value",
+            "Impact Assessment"
+          ],
+          "source": "top-level",
+          "seenCount": 5,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "stable"
+        },
+        {
+          "path": "Display",
+          "name": "Display",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "→  Time to Impact",
+            "→ Showstopper Reasoning",
+            "→ Upside Reasoning"
+          ],
+          "source": "top-level",
+          "seenCount": 5,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "stable"
+        },
+        {
+          "path": "ID",
+          "name": "ID",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Timing",
+            "MarketSize",
+            "ImpactReasoning"
+          ],
+          "source": "top-level",
+          "seenCount": 5,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "stable"
+        },
+        {
+          "path": "Parameters",
+          "name": "Parameters",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 5,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "stable"
+        },
+        {
+          "path": "Parameters.InputKeys",
+          "name": "InputKeys",
+          "types": [
+            "array"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 5,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "stable"
+        },
+        {
+          "path": "Parameters.InputKeys[]",
+          "name": "InputKeys[]",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "rampDuration",
+            "inMarketDuration",
+            "rampDownDuration",
+            "launchYear",
+            "maturityYear"
+          ],
+          "source": "parameters",
+          "seenCount": 7,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "stable"
+        },
+        {
+          "path": "Parameters.InputKeysText",
+          "name": "InputKeysText",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 3,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "stable"
+        },
+        {
+          "path": "Parameters.InputKeysText.inMarketDuration",
+          "name": "inMarketDuration",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-11T06:11:48.942Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.inMarketDuration.Left_Reasoning_Description",
+          "name": "Left_Reasoning_Description",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Reason for Pessimism tooltip"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-11T06:11:48.942Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.inMarketDuration.Left_Reasoning_Title",
+          "name": "Left_Reasoning_Title",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Reason for Low inMarketDuration"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-11T06:11:48.942Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.inMarketDuration.Right_Reasoning_Description",
+          "name": "Right_Reasoning_Description",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Reason for Optimism tooltip"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-11T06:11:48.942Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.inMarketDuration.Right_Reasoning_Title",
+          "name": "Right_Reasoning_Title",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Reason for High inMarketDuration"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-11T06:11:48.942Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.rampDuration",
+          "name": "rampDuration",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-11T06:11:48.942Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.rampDuration.Left_Reasoning_Description",
+          "name": "Left_Reasoning_Description",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Reason for low tooltip"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-11T06:11:48.942Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.rampDuration.Left_Reasoning_Title",
+          "name": "Left_Reasoning_Title",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Reason for rampDuration left"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-11T06:11:48.942Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.rampDuration.Right_Reasoning_Description",
+          "name": "Right_Reasoning_Description",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Reason for high tooltip"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-11T06:11:48.942Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.rampDuration.Right_Reasoning_Title",
+          "name": "Right_Reasoning_Title",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Reason for rampDuration right"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-11T06:11:48.942Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.showStopper",
+          "name": "showStopper",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.showStopper.Left_Reasoning_Description",
+          "name": "Left_Reasoning_Description",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Factors that increase the probability of failure. These are critical challenges or uncertainties that are difficult to overcome and can significantly reduce confidence in the business case if not resolved."
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.showStopper.Left_Reasoning_Title",
+          "name": "Left_Reasoning_Title",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Reason for Pessimism"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.showStopper.Right_Reasoning_Description",
+          "name": "Right_Reasoning_Description",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Factors that significantly increase confidence in the business case. These are strong enablers or breakthroughs that reduce risk or make success more likely when validated or achieved."
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.showStopper.Right_Reasoning_Title",
+          "name": "Right_Reasoning_Title",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Reason for Optimism"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.upside",
+          "name": "upside",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.upside.Left_Reasoning_Description",
+          "name": "Left_Reasoning_Description",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Factors that limit the potential upside of resolving the issue. These indicate that even if the issue is addressed, the improvement to the business case will be small or incremental."
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.upside.Left_Reasoning_Title",
+          "name": "Left_Reasoning_Title",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Reason for Low"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.upside.Right_Reasoning_Description",
+          "name": "Right_Reasoning_Description",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Factors that significantly increase the potential upside of resolving the issue. These indicate that solving the issue can meaningfully improve the business case through higher gains or reduced downside."
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeysText.upside.Right_Reasoning_Title",
+          "name": "Right_Reasoning_Title",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Reason for High"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.showRange",
+          "name": "showRange",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "parameters",
+          "seenCount": 4,
+          "addedAt": "2026-04-12T08:21:15.864Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "stable"
+        },
+        {
+          "path": "UsePostProcessingOutputs",
+          "name": "UsePostProcessingOutputs",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "top-level",
+          "seenCount": 5,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "stable"
+        },
+        {
+          "path": "Visible",
+          "name": "Visible",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            true
+          ],
+          "source": "top-level",
+          "seenCount": 5,
+          "addedAt": "2026-04-11T06:11:48.942Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "stable"
+        }
+      ],
+      "examples": [
+        {
+          "Command": "INPUT_SCREEN",
+          "Cluster": "Opportunity Size",
+          "Display": "→  Time to Impact",
+          "ID": "Timing",
+          "UsePostProcessingOutputs": false,
+          "Visible": true,
+          "Parameters": {
+            "InputKeys": [
+              "rampDuration",
+              "inMarketDuration",
+              "rampDownDuration"
+            ],
+            "InputKeysText": {
+              "rampDuration": {
+                "Left_Reasoning_Title": "Reason for rampDuration left",
+                "Right_Reasoning_Title": "Reason for rampDuration right",
+                "Left_Reasoning_Description": "Reason for low tooltip",
+                "Right_Reasoning_Description": "Reason for high tooltip"
+              },
+              "inMarketDuration": {
+                "Left_Reasoning_Title": "Reason for Low inMarketDuration",
+                "Right_Reasoning_Title": "Reason for High inMarketDuration",
+                "Left_Reasoning_Description": "Reason for Pessimism tooltip",
+                "Right_Reasoning_Description": "Reason for Optimism tooltip"
+              }
+            }
+          }
+        },
+        {
+          "Command": "INPUT_SCREEN",
+          "Cluster": "Evidence of Value",
+          "Display": "→  Time to Impact",
+          "ID": "Timing",
+          "UsePostProcessingOutputs": false,
+          "Visible": true,
+          "Parameters": {
+            "showRange": false,
+            "InputKeys": [
+              "launchYear",
+              "maturityYear"
+            ]
+          }
+        },
+        {
+          "Command": "INPUT_SCREEN",
+          "Cluster": "Impact Assessment",
+          "Display": "→ Showstopper Reasoning",
+          "ID": "MarketSize",
+          "UsePostProcessingOutputs": false,
+          "Visible": true,
+          "Parameters": {
+            "showRange": false,
+            "InputKeys": [
+              "showStopper"
+            ],
+            "InputKeysText": {
+              "showStopper": {
+                "Left_Reasoning_Title": "Reason for Pessimism",
+                "Right_Reasoning_Title": "Reason for Optimism",
+                "Left_Reasoning_Description": "Factors that increase the probability of failure. These are critical challenges or uncertainties that are difficult to overcome and can significantly reduce confidence in the business case if not resolved.",
+                "Right_Reasoning_Description": "Factors that significantly increase confidence in the business case. These are strong enablers or breakthroughs that reduce risk or make success more likely when validated or achieved."
+              }
+            }
+          }
+        },
+        {
+          "Command": "INPUT_SCREEN",
+          "Cluster": "Impact Assessment",
+          "Display": "→ Upside Reasoning",
+          "ID": "ImpactReasoning",
+          "UsePostProcessingOutputs": false,
+          "Visible": true,
+          "Parameters": {
+            "showRange": false,
+            "InputKeys": [
+              "upside"
+            ],
+            "InputKeysText": {
+              "upside": {
+                "Left_Reasoning_Title": "Reason for Low",
+                "Right_Reasoning_Title": "Reason for High",
+                "Left_Reasoning_Description": "Factors that limit the potential upside of resolving the issue. These indicate that even if the issue is addressed, the improvement to the business case will be small or incremental.",
+                "Right_Reasoning_Description": "Factors that significantly increase the potential upside of resolving the issue. These indicate that solving the issue can meaningfully improve the business case through higher gains or reduced downside."
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "command": "N_COLUMN_CANVAS",
+      "latestId": "N_COLUMN_CANVAS",
+      "latestDisplay": "→ Issue Scanning",
+      "visible": true,
+      "exampleCount": 1,
+      "createdAt": "2026-04-13T05:12:06.850Z",
+      "updatedAt": "2026-04-13T05:12:06.850Z",
+      "fields": [
+        {
+          "path": "Cluster",
+          "name": "Cluster",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Opportunity Assessment"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Display",
+          "name": "Display",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "→ Issue Scanning"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "ID",
+          "name": "ID",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "N_COLUMN_CANVAS"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters",
+          "name": "Parameters",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.config",
+          "name": "config",
+          "types": [
+            "array"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.config[]",
+          "name": "config[]",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 4,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.config[].color",
+          "name": "color",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "#FFB7C2",
+            "#CCCCFF",
+            "#B9EEA5",
+            "#be65db"
+          ],
+          "source": "parameters",
+          "seenCount": 4,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.config[].colorPalette",
+          "name": "colorPalette",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Peach",
+            "Lavender",
+            "Sky Blue",
+            "Minty"
+          ],
+          "source": "parameters",
+          "seenCount": 4,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.config[].title",
+          "name": "title",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Technical",
+            "Competitiveness",
+            "Business Operations",
+            "Other"
+          ],
+          "source": "parameters",
+          "seenCount": 4,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.config[].type",
+          "name": "type",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "technical",
+            "competitiveness",
+            "BUSINESS OPERATIONS",
+            "OTHER"
+          ],
+          "source": "parameters",
+          "seenCount": 4,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.maxDescriptionLimit",
+          "name": "maxDescriptionLimit",
+          "types": [
+            "integer"
+          ],
+          "examples": [
+            18
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "UsePostProcessingOutputs",
+          "name": "UsePostProcessingOutputs",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Visible",
+          "name": "Visible",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            true
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        }
+      ],
+      "examples": [
+        {
+          "Command": "N_COLUMN_CANVAS",
+          "Cluster": "Opportunity Assessment",
+          "Display": "→ Issue Scanning",
+          "ID": "N_COLUMN_CANVAS",
+          "UsePostProcessingOutputs": false,
+          "Visible": true,
+          "Parameters": {
+            "maxDescriptionLimit": 18,
+            "config": [
+              {
+                "type": "technical",
+                "title": "Technical",
+                "colorPalette": "Peach",
+                "color": "#FFB7C2"
+              },
+              {
+                "type": "competitiveness",
+                "title": "Competitiveness",
+                "colorPalette": "Lavender",
+                "color": "#CCCCFF"
+              },
+              {
+                "type": "BUSINESS OPERATIONS",
+                "title": "Business Operations",
+                "colorPalette": "Sky Blue",
+                "color": "#B9EEA5"
+              },
+              {
+                "type": "OTHER",
+                "title": "Other",
+                "colorPalette": "Minty",
+                "color": "#be65db"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "command": "NEW_LEARNING_PLAN",
+      "latestId": "NEW_LEARNING_PLAN",
+      "latestDisplay": "Manage Experiments",
+      "visible": true,
+      "exampleCount": 1,
+      "createdAt": "2026-04-13T05:12:06.850Z",
+      "updatedAt": "2026-04-13T05:12:06.850Z",
+      "fields": [
+        {
+          "path": "Cluster",
+          "name": "Cluster",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Learning Plan"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Display",
+          "name": "Display",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Manage Experiments"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "ID",
+          "name": "ID",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "NEW_LEARNING_PLAN"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters",
+          "name": "Parameters",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeys",
+          "name": "InputKeys",
+          "types": [
+            "array"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.InputKeys[]",
+          "name": "InputKeys[]",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "fteRate"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "UsePostProcessingOutputs",
+          "name": "UsePostProcessingOutputs",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Visible",
+          "name": "Visible",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            true
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        }
+      ],
+      "examples": [
+        {
+          "Command": "NEW_LEARNING_PLAN",
+          "Cluster": "Learning Plan",
+          "Display": "Manage Experiments",
+          "ID": "NEW_LEARNING_PLAN",
+          "UsePostProcessingOutputs": false,
+          "Visible": true,
+          "Parameters": {
+            "InputKeys": [
+              "fteRate"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "command": "READINESS",
+      "latestId": "READINESS",
+      "latestDisplay": "Surprise Index",
+      "visible": false,
+      "exampleCount": 1,
+      "createdAt": "2026-04-13T05:12:06.850Z",
+      "updatedAt": "2026-04-13T05:12:06.850Z",
+      "fields": [
+        {
+          "path": "Cluster",
+          "name": "Cluster",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Learning Plan"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Display",
+          "name": "Display",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Surprise Index"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "ID",
+          "name": "ID",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "READINESS"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters",
+          "name": "Parameters",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "UsePostProcessingOutputs",
+          "name": "UsePostProcessingOutputs",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Visible",
+          "name": "Visible",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        }
+      ],
+      "examples": [
+        {
+          "Command": "READINESS",
+          "Cluster": "Learning Plan",
+          "Display": "Surprise Index",
+          "ID": "READINESS",
+          "UsePostProcessingOutputs": false,
+          "Visible": false,
+          "Parameters": {}
+        }
+      ]
+    },
+    {
+      "command": "TEXT",
+      "latestId": "LillyDescriptions",
+      "latestDisplay": "→ Strategy Description",
+      "visible": true,
+      "exampleCount": 1,
+      "createdAt": "2026-04-13T05:12:06.850Z",
+      "updatedAt": "2026-04-13T05:12:06.850Z",
+      "fields": [
+        {
+          "path": "Display",
+          "name": "Display",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "→ Strategy Description"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "ID",
+          "name": "ID",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "LillyDescriptions"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters",
+          "name": "Parameters",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.Boxes",
+          "name": "Boxes",
+          "types": [
+            "array"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.Boxes[]",
+          "name": "Boxes[]",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 2,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.Boxes[].Description",
+          "name": "Description",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Describe the desired business outcome of your program, i.e. what do aim to accomplish with this project. Be specific enough to communicate clearly why leaders should care about the project. For a portfolio project, this typically includes a summary of the target product profile you aim to achieve for the patient, differentiation from competitors, and how the project fits in DOCTA strategy/portfolio. For platform work, it would describe performance expectations.",
+            "Describe how the goal will/can be accomplished in general terms, especially the most important or challenging aspects of the GOAL. The APPROACH hinges on key biological or clinical hypotheses. Note you might have multiple APPROACHES to achieve the GOAL.  Pick your primary APPROACH."
+          ],
+          "source": "parameters",
+          "seenCount": 2,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.Boxes[].key",
+          "name": "key",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "strategyDescription",
+            "projectDescription"
+          ],
+          "source": "parameters",
+          "seenCount": 2,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.Boxes[].Placeholder",
+          "name": "Placeholder",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Please enter goal description here...",
+            "Please enter approach description here..."
+          ],
+          "source": "parameters",
+          "seenCount": 2,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.Boxes[].Rows",
+          "name": "Rows",
+          "types": [
+            "integer"
+          ],
+          "examples": [
+            5
+          ],
+          "source": "parameters",
+          "seenCount": 2,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.Boxes[].Title",
+          "name": "Title",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Goal Description",
+            "Approach Description"
+          ],
+          "source": "parameters",
+          "seenCount": 2,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Visible",
+          "name": "Visible",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            true
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        }
+      ],
+      "examples": [
+        {
+          "Command": "TEXT",
+          "Parameters": {
+            "Boxes": [
+              {
+                "Rows": 5,
+                "key": "strategyDescription",
+                "Title": "Goal Description",
+                "Description": "Describe the desired business outcome of your program, i.e. what do aim to accomplish with this project. Be specific enough to communicate clearly why leaders should care about the project. For a portfolio project, this typically includes a summary of the target product profile you aim to achieve for the patient, differentiation from competitors, and how the project fits in DOCTA strategy/portfolio. For platform work, it would describe performance expectations.",
+                "Placeholder": "Please enter goal description here..."
+              },
+              {
+                "Rows": 5,
+                "key": "projectDescription",
+                "Title": "Approach Description",
+                "Description": "Describe how the goal will/can be accomplished in general terms, especially the most important or challenging aspects of the GOAL. The APPROACH hinges on key biological or clinical hypotheses. Note you might have multiple APPROACHES to achieve the GOAL.  Pick your primary APPROACH.",
+                "Placeholder": "Please enter approach description here..."
+              }
+            ]
+          },
+          "Display": "→ Strategy Description",
+          "Visible": true,
+          "ID": "LillyDescriptions"
+        }
+      ]
+    },
+    {
+      "command": "TORNADODIST",
+      "latestId": "Tornado",
+      "latestDisplay": "Tornado",
+      "visible": false,
+      "exampleCount": 1,
+      "createdAt": "2026-04-13T05:12:06.850Z",
+      "updatedAt": "2026-04-13T05:12:06.850Z",
+      "fields": [
+        {
+          "path": "Cluster",
+          "name": "Cluster",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Opportunity Size"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Display",
+          "name": "Display",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Tornado"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "ID",
+          "name": "ID",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Tornado"
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters",
+          "name": "Parameters",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.ChartTitle",
+          "name": "ChartTitle",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            ""
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.CombinedUncertaintyLabel",
+          "name": "CombinedUncertaintyLabel",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "Total Combined Uncertainty"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.Depth",
+          "name": "Depth",
+          "types": [
+            "integer"
+          ],
+          "examples": [
+            3
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.ValueMetricKeys",
+          "name": "ValueMetricKeys",
+          "types": [
+            "array"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.ValueMetricKeys[]",
+          "name": "ValueMetricKeys[]",
+          "types": [
+            "string"
+          ],
+          "examples": [
+            "GrossRevenue"
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.Weights",
+          "name": "Weights",
+          "types": [
+            "object"
+          ],
+          "examples": [],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.Weights.High",
+          "name": "High",
+          "types": [
+            "number"
+          ],
+          "examples": [
+            0.25
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.Weights.Low",
+          "name": "Low",
+          "types": [
+            "number"
+          ],
+          "examples": [
+            0.25
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Parameters.Weights.Med",
+          "name": "Med",
+          "types": [
+            "number"
+          ],
+          "examples": [
+            0.5
+          ],
+          "source": "parameters",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "UsePostProcessingOutputs",
+          "name": "UsePostProcessingOutputs",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        },
+        {
+          "path": "Visible",
+          "name": "Visible",
+          "types": [
+            "boolean"
+          ],
+          "examples": [
+            false
+          ],
+          "source": "top-level",
+          "seenCount": 1,
+          "addedAt": "2026-04-13T05:12:06.850Z",
+          "updatedAt": "2026-04-13T05:12:06.850Z",
+          "status": "new"
+        }
+      ],
+      "examples": [
+        {
+          "Command": "TORNADODIST",
+          "Cluster": "Opportunity Size",
+          "Display": "Tornado",
+          "ID": "Tornado",
+          "UsePostProcessingOutputs": false,
+          "Visible": false,
+          "Parameters": {
+            "ChartTitle": "",
+            "CombinedUncertaintyLabel": "Total Combined Uncertainty",
+            "Depth": 3,
+            "ValueMetricKeys": [
+              "GrossRevenue"
+            ],
+            "Weights": {
+              "High": 0.25,
+              "Med": 0.5,
+              "Low": 0.25
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-04-15T07:35:05.338Z"
+}

@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Labs Sans";
+  src:
+    local("Noto Sans"),
+    local("Lucida Sans"),
+    local("Segoe UI"),
+    local("Helvetica Neue");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Labs Serif";
+  src:
+    local("Times New Roman"),
+    local("Times"),
+    local("Georgia");
+  font-display: swap;
+}
+
+:root {
+  --color-page: #f3f5f7;
+  --color-shell: #274f61;
+  --color-shell-strong: #1d3a49;
+  --color-panel: #ffffff;
+  --color-panel-muted: #f7f9fb;
+  --color-panel-strong: #eef3f7;
+  --color-line: #d5dde6;
+  --color-line-strong: #b8c5d2;
+  --color-ink: #3f4a5a;
+  --color-soft: #66778a;
+  --color-muted: #8d9aaa;
+  --color-heading: #3f4a5a;
+  --color-accent: #a6191d;
+  --color-accent-soft: rgba(166, 25, 29, 0.1);
+  --color-selected: #d9e8f2;
+  --color-primary-900: #193948;
+  --color-primary-800: #224d61;
+  --color-primary-700: #2e647a;
+  --color-primary-600: #4e86a4;
+  --color-primary-500: #79a9c2;
+  --color-primary-400: #9bc0d3;
+  --color-primary-300: #bad3e0;
+  --color-primary-200: #d6e4ec;
+  --color-primary-100: #edf4f8;
+  --color-aux-700: #a96a46;
+  --color-aux-500: #dca17f;
+  --color-aux-200: #f3ddd1;
+  --color-danger: #c1322b;
+  --color-danger-soft: #fde5e3;
+  --color-warning: #ca8515;
+  --color-warning-soft: #fef0d5;
+  --color-success: #2e7d45;
+  --color-success-soft: #deefe3;
+  --color-info: #1f8bcf;
+  --color-info-soft: #e2f2fc;
+  --font-sans: "Labs Sans", "Noto Sans", "Lucida Sans", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: "Labs Serif", "Times New Roman", Times, serif;
+  --font-mono: "SFMono-Regular", "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  --shadow-shell: 0 18px 40px rgba(19, 37, 48, 0.12);
+  --shadow-panel: 0 8px 24px rgba(63, 74, 90, 0.08);
+}
+
+@theme inline {
+  --color-background: var(--color-page);
+  --color-foreground: var(--color-ink);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--color-page);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top right, rgba(121, 169, 194, 0.12), transparent 24%),
+    linear-gradient(180deg, #f8fafc 0%, #f3f5f7 100%);
+  color: var(--color-ink);
+  font-family: var(--font-sans), sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(166, 25, 29, 0.16);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+@media (max-width: 1023px) {
+  html {
+    background: var(--color-page);
+  }
+
+  body {
+    background: var(--color-page);
+  }
+}

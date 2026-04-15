@@ -1,0 +1,777 @@
+{
+    "ID": "QaAutomationDemo2021MakeSellMatureAssessment40Year",
+    "MENU": [
+      {
+        "ID": "Description",
+        "menuID": "Description",
+        "Display": "Project Description",
+        "Command": "DESCRIPTION",
+        "Parameters": {},
+        "Visible": true
+      },
+      {
+        "Display": "Text Widget w/ Multiple Boxes",
+        "Visible": true,
+        "Command": "TEXT",
+        "ID": "LillyDescriptions",
+        "Parameters": {
+          "Boxes": [
+            {
+              "Rows": 15,
+              "key": "strategyDescription",
+              "Title": "Strategy Description",
+              "Description": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source.",
+              "Placeholder": "Please enter strategy description here..."
+            },
+            {
+              "Rows": 15,
+              "key": "projectDescription",
+              "Title": "Project Description",
+              "Placeholder": "hellooooo",
+              "Description": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source."
+            },
+            {
+              "Rows": 15,
+              "key": "productDescription",
+              "Title": "Product Description",
+              "Placeholder": "123 Please enter Product description here..."
+            },
+            {
+              "Rows": 15,
+              "key": "alpha",
+              "Title": "betaa",
+              "Placeholder": "gama",
+              "Description": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source."
+            },
+            {
+              "Rows": 15,
+              "key": "testing",
+              "Title": "testing title",
+              "Placeholder": "GAMA",
+              "Description": "try to test"
+            },
+            {
+              "Rows": 15,
+              "key": "test2",
+              "Title": "true",
+              "Placeholder": "",
+              "Description": "this is the testing description"
+            }
+          ]
+        }
+      },
+      {
+        "Command": "GUIDANCE",
+        "Cluster": "Testing",
+        "Display": "Command: Guidance",
+        "Parameters": {},
+        "ID": "AbstractGuidance",
+        "Visible": true
+      },
+      {
+        "Command": "TEXT",
+        "Cluster": "Testing",
+        "Display": "Command: TEXT",
+        "Parameters": {
+          "Boxes": [
+            {
+              "Rows": 10,
+              "key": "activeIngredient",
+              "Title": "Active Ingredient"
+            },
+            {
+              "Rows": 10,
+              "key": "mechanism",
+              "Title": "Mechanism of Action"
+            },
+            {
+              "Rows": 10,
+              "key": "indication",
+              "Title": "Indication"
+            }
+          ]
+        },
+        "ID": "Abstract",
+        "Visible": true
+      },
+      {
+        "Command": "INPUT_SCREEN",
+        "Cluster": "Testing",
+        "Display": "INPUTS",
+        "ID": "INPUTS",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "InputKeys": [
+            "methodoindex",
+            "modelindex",
+            "localCurrency",
+            "pCCode",
+            {
+              "Description": "Unit of Sale",
+              "Key": "unitchoice",
+              "Precision": 0,
+              "Units": "",
+              "Formula": "unitOfSale",
+              "OperateOnKeys": [
+                "unitOfSale"
+              ],
+              "Type": "LIVE",
+              "Display": "Unit of Sale (UOS)"
+            },
+            {
+              "Type": "SAVE",
+              "Description": "Unit of sale",
+              "Constraint": "text",
+              "Key": "unitOfSale",
+              "Database": "PC Code",
+              "Display": "Unit of sale",
+              "SaveIf": "pCCode",
+              "ReferenceColHeader": "PCCode",
+              "RequiredColHeader": "UnitOfSale"
+            }
+          ]
+        }
+      },
+      {
+        "Cluster": "Testing",
+        "Command": "INPUT_SCREEN",
+        "Display": "INPUTS: UOS Volume",
+        "ID": "INPUTS:UOSVolume",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "InputKeys": [
+            "volumeuos",
+            {
+              "Description": "Unit of Sale",
+              "Key": "unitchoice",
+              "Precision": 0,
+              "Units": "",
+              "Formula": "unitOfSale",
+              "OperateOnKeys": [
+                "unitOfSale"
+              ],
+              "Type": "LIVE",
+              "Display": "Unit of Sale (UOS)"
+            },
+            "tamQA",
+            "penetration",
+            "peakMarketShare",
+            {
+              "Description": "This is Base Case Market Treated Area * Rate per ha * Treated Area Market Share for the Share Method",
+              "Precision": 2,
+              "Key": "tampen",
+              "Units": "thousand UOS",
+              "Formula": "tamQA*penetration*peakMarketShare",
+              "OperateOnKeys": [
+                "tamQA",
+                "penetration",
+                "peakMarketShare"
+              ],
+              "Type": "LIVE",
+              "Display": "Calculated Volume (Share Method)"
+            },
+            {
+              "Description": "Choice of evaluation method",
+              "Key": "evalchoice",
+              "Precision": 0,
+              "Units": "",
+              "Formula": "methodoindex",
+              "OperateOnKeys": [
+                "methodoindex"
+              ],
+              "Type": "LIVE",
+              "Display": "Evaluation Method in Use"
+            },
+            {
+              "Description": "Choice of calculation model",
+              "Key": "calcchoice",
+              "Precision": 0,
+              "Units": "",
+              "Formula": "modelindex",
+              "OperateOnKeys": [
+                "modelindex"
+              ],
+              "Type": "LIVE",
+              "Display": "Calculation Model in Use"
+            }
+          ]
+        }
+      },
+      {
+        "Command": "ProjectCategoryAssignment",
+        "Cluster": "Classification",
+        "Display": "Project: Categories",
+        "ID": "CateAssignPage",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {}
+      },
+      {
+        "Command": "INPUT_SCREEN",
+        "Display": "INPUTS:  Adjacency Assessment",
+        "Cluster": "Classification",
+        "ID": "INPUTS:AdjacencyAssessment",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "InputKeys": [
+            "technologyCAN",
+            "MarketCAN"
+          ]
+        }
+      },
+      {
+        "Command": "IMAGE",
+        "Cluster": "Classification",
+        "Display": "Adjacency Definitions",
+        "ID": "treeTree",
+        "UsePostProcessingOutputs": false,
+        "Visible": false,
+        "Parameters": {
+          "CellLink": "Adjacency!adjacenyDefs",
+          "OutputKey": "tree",
+          "Type": "RANGE",
+          "FitToScreen": false
+        }
+      },
+      {
+        "Command": "INPUT_SCREEN",
+        "Cluster": "Classification",
+        "Display": "INPUT:  Project Start Date",
+        "ID": "INPUT:ProjectStartDate",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "InputKeys": [
+            "projectStartDate",
+            "accretive",
+            "accretiveexp",
+            {
+              "Description": "Choice of evaluation method",
+              "Key": "evalchoice",
+              "Precision": 0,
+              "Units": "",
+              "Formula": "methodoindex",
+              "OperateOnKeys": [
+                "methodoindex"
+              ],
+              "Type": "LIVE",
+              "Display": "Evaluation Method in Use"
+            },
+            {
+              "Description": "Choice of calculation model",
+              "Key": "calcchoice",
+              "Precision": 0,
+              "Units": "",
+              "Formula": "modelindex",
+              "OperateOnKeys": [
+                "modelindex"
+              ],
+              "Type": "LIVE",
+              "Display": "Calculation Model in Use"
+            }
+          ]
+        }
+      },
+      {
+        "Command": "TABLE_INPUT",
+        "Cluster": "Development Plan",
+        "Display": "INPUT TABLE: Development Costs and Timing",
+        "ID": "INPUTTABLE:DevelopmentCostsandTiming",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "InputKey": "devInputs"
+        },
+        "Reference": {
+          "Keys": [
+            "fteRate",
+            ""
+          ]
+        }
+      },
+      {
+        "Command": "INPUT_SCREEN",
+        "Display": "INPUTS:  Maturity Assessment",
+        "Cluster": "Development Plan",
+        "ID": "INPUTS:ProbabilityMatrix",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "InputKeys": [
+            "technology",
+            "valueProp",
+            "manufacturing"
+          ]
+        }
+      },
+      {
+        "Command": "IMAGE",
+        "Cluster": "Development Plan",
+        "Display": "Development Plan Summary",
+        "ID": "devPlanDevPlan",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "CellLink": "DevPlan!devPlan",
+          "OutputKey": "devPlan",
+          "Type": "RANGE",
+          "FitToScreen": true
+        }
+      },
+      {
+        "Command": "IMAGE",
+        "Cluster": "Development Plan",
+        "Display": "Development Phase Tree",
+        "ID": "devTreeDevTree",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "CellLink": "DevTree!devTree",
+          "OutputKey": "devTree",
+          "Type": "RANGE",
+          "FitToScreen": true
+        }
+      },
+      {
+        "Command": "IMAGE",
+        "Cluster": "Development Plan",
+        "Display": "Probability of Success Analysis",
+        "ID": "ProbSuccessAnalysisDevTree",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "CellLink": "DevTree!ProbSuccessAnalysis",
+          "OutputKey": "ProbSuccessAnalysis",
+          "Type": "RANGE",
+          "FitToScreen": true
+        }
+      },
+      {
+        "Command": "IMAGE",
+        "Display": "PoS Analysis",
+        "Cluster": "Development Plan",
+        "ID": "phasseProbReportProbabilityMatrix",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "CellLink": "ProbabilityMatrix!phasseProbReport",
+          "OutputKey": "phasseProbReport",
+          "Type": "RANGE",
+          "FitToScreen": true
+        }
+      },
+      {
+        "Command": "IMAGE",
+        "Display": "Probability Matrix Rubrik",
+        "Cluster": "Development Plan",
+        "ID": "probMatrixRubrik",
+        "UsePostProcessingOutputs": false,
+        "Visible": false,
+        "Parameters": {
+          "CellLink": "Rubrik!probMatrixRubrik",
+          "OutputKey": "probMatrixRubrik",
+          "Type": "RANGE",
+          "FitToScreen": true
+        }
+      },
+      {
+        "Command": "TABLE",
+        "Cluster": "Development Plan",
+        "Display": "Resources By Year",
+        "ID": "DevResourcesByYearResults",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "CellLink": "Results!DevResourcesByYear",
+          "OutputKey": "DevResourcesByYear",
+          "Pnl": true
+        }
+      },
+      {
+        "Command": "INPUT_SCREEN",
+        "Cluster": "Commercial Impact",
+        "Display": "INPUTS:  Market Size",
+        "ID": "INPUTS:MarketSize&Timing",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "InputKeys": [
+            "tam",
+            "share",
+            "asp",
+            {
+              "Description": "Gross Revenue in a Mature Year ($M)",
+              "Key": "grossRev",
+              "Precision": 2,
+              "Units": "",
+              "Formula": "tam*share*asp/1000000",
+              "OperateOnKeys": [
+                "tam",
+                "share",
+                "asp"
+              ],
+              "Type": "LIVE",
+              "Display": "Gross Revenue in a Mature Year ($M)"
+            }
+          ]
+        }
+      },
+      {
+        "Command": "INPUT_SCREEN",
+        "Cluster": "Commercial Impact",
+        "Display": "INPUTS:  Costs",
+        "ID": "INPUTS:ProjectEconomics",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "InputKeys": [
+            "bom",
+            "gnaCosts",
+            "salesCosts"
+          ]
+        }
+      },
+      {
+        "Command": "INPUT_SCREEN",
+        "Cluster": "Commercial Impact",
+        "Display": "INPUTS:  Project Life Cycle",
+        "ID": "INPUTS:ProjectLifeCycle",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "InputKeys": [
+            "rampDuration",
+            "inMarketDuration",
+            "rampDownDuration"
+          ]
+        }
+      },
+      {
+        "Command": "IMAGE",
+        "Cluster": "Commercial Impact",
+        "Display": "Project Lifecycle",
+        "ID": "productRampCalculations",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "CellLink": "Calculations!productRamp",
+          "OutputKey": "productRamp",
+          "Type": "RANGE",
+          "FitToScreen": true
+        }
+      },
+      {
+        "Command": "IMAGE",
+        "Cluster": "Commercial Impact",
+        "Display": "Mature Year Example Calculation",
+        "ID": "matureYearCalcMature Year Calculation",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "CellLink": "'Mature Year Calculation'!matureYearCalc",
+          "OutputKey": "matureYearCalc",
+          "Type": "RANGE",
+          "FitToScreen": true
+        }
+      },
+      {
+        "Command": "TORNADODIST",
+        "Cluster": "Commercial Impact",
+        "Display": "Tornado",
+        "ID": "Tornado",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "ChartTitle": "",
+          "CombinedUncertaintyLabel": "Project Combined Uncertainty",
+          "Depth": 3,
+          "ValueMetricKeys": [
+            "npvOperatingProfit",
+            "grossMarginBaseYearPlus3",
+            "grossMarginBaseYearPlus5",
+            "grossMarginBaseYearPlus10",
+            "grossMarginBaseYearPlus20",
+            "grossMarginBaseYearPlus25",
+            "grossRevenueBaseYearPlus3",
+            "grossRevenueBaseYearPlus5",
+            "grossRevenueBaseYearPlus10",
+            "grossRevenueBaseYearPlus20",
+            "grossRevenueBaseYearPlus25"
+          ],
+          "Weights": {
+            "High": 0.25,
+            "Med": 0.5,
+            "Low": 0.25
+          },
+          "MetaLogKeys": [
+            "npvOperatingProfit",
+            "grossMarginBaseYearPlus3",
+            "grossMarginBaseYearPlus5",
+            "grossMarginBaseYearPlus10",
+            "grossMarginBaseYearPlus20",
+            "grossMarginBaseYearPlus25",
+            "grossRevenueBaseYearPlus3",
+            "grossRevenueBaseYearPlus5",
+            "grossRevenueBaseYearPlus10",
+            "grossRevenueBaseYearPlus20",
+            "grossRevenueBaseYearPlus25"
+          ]
+        }
+      },
+      {
+        "UsePostProcessingOutputs": false,
+        "Parameters": {
+          "CellLink": "Waterfall!waterfall",
+          "OutputKey": "waterfall",
+          "Sets": [
+            {
+              "Units": "million dollars",
+              "yTitle": "Net Present Value",
+              "name": "Net Present Value",
+              "OutputKey": "waterfall"
+            }
+          ]
+        },
+        "ID": "NewWaterfall",
+        "Visible": true,
+        "Command": "WATERFALL",
+        "Cluster": "Commercial Impact",
+        "Display": "Waterfall"
+      },
+      {
+        "Command": "TABLE",
+        "Cluster": "Financial Tables & Reports",
+        "Display": "Base Case Calculations",
+        "ID": "baseCaseCalculationsTableResults",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "CellLink": "Results!baseCaseCalculationsTable",
+          "OutputKey": "baseCaseCalculationsTable",
+          "Pnl": true
+        }
+      },
+      {
+        "Command": "TABLE",
+        "Cluster": "Financial Tables & Reports",
+        "Display": "Base Case Financial Report",
+        "ID": "baseCaseFinancialSummaryResults",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "CellLink": "Results!baseCaseFinancialSummary",
+          "OutputKey": "baseCaseFinancialSummary",
+          "Pnl": true
+        }
+      },
+      {
+        "Command": "TABLE",
+        "Cluster": "Financial Tables & Reports",
+        "Display": "Probability-Adjusted Financial Report",
+        "ID": "ProbabilityWeightedFinancialSummaryResults",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "CellLink": "Results!ProbabilityWeightedFinancialSummary",
+          "OutputKey": "ProbabilityWeightedFinancialSummary",
+          "Pnl": true
+        }
+      },
+      {
+        "Command": "IMAGE",
+        "Cluster": "Analysis",
+        "Display": "Decision Tree",
+        "ID": "FancyTreeFancyTree",
+        "UsePostProcessingOutputs": true,
+        "Visible": true,
+        "Parameters": {
+          "CellLink": "FancyTree!FancyTree",
+          "OutputKey": "FancyTree",
+          "Type": "RANGE",
+          "FitToScreen": true
+        }
+      },
+      {
+        "UsePostProcessingOutputs": false,
+        "Parameters": {
+          "MetaLogID": "NPVFullDistributionGivenSuccess",
+          "ReferenceTableID": "baseCaseCalculationsTable",
+          "MetaLogKeysTableIndexMap": {
+            "grossMarginBaseYearPlus3": 4,
+            "grossMarginBaseYearPlus5": 6,
+            "grossMarginBaseYearPlus10": 11
+          },
+          "ChartTitle": "Gross Maring Envelope Chart"
+        },
+        "ID": "EnvelopeChart",
+        "Visible": false,
+        "Command": "ENVELOPE_CHART",
+        "Display": "Envelope Chart"
+      },
+      {
+        "Command": "TABLE",
+        "Cluster": "Analysis",
+        "Display": "Summary",
+        "ID": "summaryTableResults",
+        "UsePostProcessingOutputs": true,
+        "Visible": true,
+        "Parameters": {
+          "CellLink": "Results!summaryTable",
+          "OutputKey": "summaryTable",
+          "Pnl": false
+        }
+      },
+      {
+        "Command": "METALOG_DISPLAY",
+        "Cluster": "Analysis",
+        "Display": "NPV Full Distribution Given Success",
+        "ID": "NPVFullDistributionGivenSuccess",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "MetaLogKeys": [
+            "npvOperatingProfit",
+            "grossMarginBaseYearPlus3",
+            "grossMarginBaseYearPlus5",
+            "grossMarginBaseYearPlus10",
+            "grossMarginBaseYearPlus20",
+            "grossMarginBaseYearPlus25"
+          ],
+          "CalcMVSFromFittedPoints": true
+        }
+      },
+      {
+        "Command": "METALOG_DISPLAY",
+        "Cluster": "Analysis",
+        "Display": "NPV Full Distribution",
+        "ID": "NPVFullDistribution",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "MetaLogKeys": [
+            "npvOperatingProfit"
+          ],
+          "FailureBranch": {
+            "Stages": [
+              {
+                "NodeLookup": "Outputs",
+                "ProbabilityKey": "",
+                "SubtractionValueKey": "",
+                "ProbabilityFailureOfStageKey": "pFailPhase1",
+                "CumeCostOfStageKey": "cumeCostPhase1"
+              },
+              {
+                "NodeLookup": "Outputs",
+                "ProbabilityKey": "",
+                "SubtractionValueKey": "",
+                "ProbabilityFailureOfStageKey": "pFailPhase2",
+                "CumeCostOfStageKey": "cumeCostPhase2"
+              },
+              {
+                "NodeLookup": "Outputs",
+                "ProbabilityKey": "",
+                "SubtractionValueKey": "",
+                "ProbabilityFailureOfStageKey": "pFailPhase3",
+                "CumeCostOfStageKey": "cumeCostPhase3"
+              }
+            ],
+            "SubtractCostGivenSuccess": true
+          },
+          "CalcMVSFromFittedPoints": true
+        }
+      },
+      {
+        "Command": "SCATTER_PLOT",
+        "Cluster": "Analysis",
+        "ID": "valueProfile",
+        "Parameters": {
+          "SameScale": false,
+          "Sets": [
+            {
+              "y": "Outputs['OperatingProfit']",
+              "x": "Outputs['MarketShare']",
+              "xTitle": "Market Share",
+              "yTitle": "Operating Profit",
+              "name": "Market Share vs Operating Profit"
+            }
+          ]
+        },
+        "Display": "Leaf Scatter Plot: Market Share vs Operating Profit"
+      },
+      {
+        "Command": "METALOG_DISPLAY",
+        "Cluster": "Analysis",
+        "Display": "Gross Margin/Revenue Full Distribution",
+        "ID": "GrossMargin_RevenueFullDistribution",
+        "UsePostProcessingOutputs": false,
+        "Visible": true,
+        "Parameters": {
+          "MetaLogKeys": [
+            "grossMarginBaseYearPlus3",
+            "grossMarginBaseYearPlus5",
+            "grossMarginBaseYearPlus10",
+            "grossRevenueBaseYearPlus3",
+            "grossRevenueBaseYearPlus5",
+            "grossRevenueBaseYearPlus10"
+          ],
+          "FailureBranch": {
+            "Stages": [
+              {
+                "NodeLookup": "Outputs",
+                "ProbabilityKey": "",
+                "SubtractionValueKey": "",
+                "ProbabilityFailureOfStageKey": "pFailPhase1",
+                "CumeCostOfStageKey": "revCostPhase1"
+              },
+              {
+                "NodeLookup": "Outputs",
+                "ProbabilityKey": "",
+                "SubtractionValueKey": "",
+                "ProbabilityFailureOfStageKey": "pFailPhase2",
+                "CumeCostOfStageKey": "revCostPhase2"
+              },
+              {
+                "NodeLookup": "Outputs",
+                "ProbabilityKey": "",
+                "SubtractionValueKey": "",
+                "ProbabilityFailureOfStageKey": "pFailPhase3",
+                "CumeCostOfStageKey": "pFailPhase3"
+              }
+            ],
+            "SubtractCostGivenSuccess": true
+          },
+          "CalcMVSFromFittedPoints": true
+        }
+      }
+    ],
+    "PostProcessingOutputsForPortfolio": [
+      {
+        "SendBack": "Tree!tornadoHigh",
+        "Reference": "TornadoDistOutputs[0].Summary[2]",
+        "Key": "High_Calculations_npvOperatingProfit",
+        "Title": "High of Calculations_npvOperatingProfit"
+      },
+      {
+        "SendBack": "Tree!tornadoMed",
+        "Reference": "TornadoDistOutputs[0].Summary[1]",
+        "Key": "Med_Calculations_npvOperatingProfit",
+        "Title": "Med of Calculations_npvOperatingProfit"
+      },
+      {
+        "SendBack": "Tree!tornadoLow",
+        "Reference": "TornadoDistOutputs[0].Summary[0]",
+        "Key": "Low_Calculations_npvOperatingProfit",
+        "Title": "Low of Calculations_npvOperatingProfit"
+      },
+      {
+        "SendBack": "Tree!tornadoExpected",
+        "Reference": "TornadoDistOutputs[0].Mean",
+        "Key": "Mean_Calculations_npvOperatingProfit",
+        "Title": "Mean of Calculations_npvOperatingProfit"
+      }
+    ],
+    "Platform": false
+  }

@@ -1,0 +1,2326 @@
+{
+  "layer": "portfolio-structure",
+  "title": "Portfolio Structure JSON",
+  "description": "Reference documentation for SmartOrg portfolio-layer widgets and fields.",
+  "sourceFile": "relavent-data/portfolio-structure-docs.json",
+  "stats": {
+    "widgetCount": 15,
+    "fieldCount": 122,
+    "fieldTypes": [
+      [
+        "string",
+        63
+      ],
+      [
+        "array",
+        38
+      ],
+      [
+        "boolean",
+        11
+      ],
+      [
+        "integer",
+        7
+      ],
+      [
+        "number",
+        3
+      ]
+    ],
+    "statusCounts": [
+      [
+        "stable",
+        122
+      ]
+    ],
+    "commandFamilies": [
+      [
+        "ADD_TABLES",
+        4
+      ],
+      [
+        "PORTFOLIO_UNCERTAINTY",
+        3
+      ],
+      [
+        "COMPARE_VALUE",
+        2
+      ],
+      [
+        "COMPARE_UNCERTAINTY",
+        1
+      ],
+      [
+        "BUBBLE_CHART",
+        1
+      ],
+      [
+        "INNOVATION_SCREEN",
+        1
+      ],
+      [
+        "CFO_CHART",
+        1
+      ],
+      [
+        "GOAL_ANALYSIS",
+        1
+      ],
+      [
+        "SCATTER_PLOT",
+        1
+      ]
+    ],
+    "clusters": [
+      [
+        "Comparisons",
+        4
+      ],
+      [
+        "Optimization",
+        4
+      ],
+      [
+        "Roll-Ups",
+        3
+      ],
+      [
+        "Analysis",
+        3
+      ],
+      [
+        "General",
+        1
+      ]
+    ],
+    "visibleCount": 14
+  },
+  "widgets": [
+    {
+      "id": "widget:portfolio-structure:compareUncertainty",
+      "name": "Compare Uncertainty",
+      "identifier": "compareUncertainty",
+      "description": "Rendered to users as 'Compare Uncertainty'. Appears in the Comparisons cluster. Uses the `COMPARE_UNCERTAINTY` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "NodeLookup",
+          "path": "Parameters.NodeLookup",
+          "type": "string",
+          "required": false,
+          "default": "TornadoDistOutputs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.NodeLookup`.",
+          "example": "TornadoDistOutputs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "MeanLabel",
+          "path": "Parameters.MeanLabel",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.MeanLabel`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Keys",
+          "path": "Parameters.Keys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "Key",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "Summary",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "Mean",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "Display",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "Units",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Keys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "COMPARE_UNCERTAINTY",
+      "cluster": "Comparisons",
+      "visible": true,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:portfolio-structure:compareValue",
+      "name": "Compare Value",
+      "identifier": "compareValue",
+      "description": "Rendered to users as 'Compare Value'. Appears in the Comparisons cluster. Uses the `COMPARE_VALUE` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "NodeLookup",
+          "path": "Parameters.NodeLookup",
+          "type": "string",
+          "required": false,
+          "default": "Outputs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.NodeLookup`.",
+          "example": "Outputs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Keys",
+          "path": "Parameters.Keys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "npvOperatingProfit",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Keys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Titles",
+          "path": "Parameters.Titles",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "NPV Operating Profit",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Titles`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Units",
+          "path": "Parameters.Units",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "NPV Operating Profit (million dollars)",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Units`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Total",
+          "path": "Parameters.Total",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Total`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "COMPARE_VALUE",
+      "cluster": "Comparisons",
+      "visible": true,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": [
+        "npvOperatingProfit"
+      ]
+    },
+    {
+      "id": "widget:portfolio-structure:CompareProbabilities",
+      "name": "Compare Probabilities",
+      "identifier": "CompareProbabilities",
+      "description": "Rendered to users as 'Compare Probabilities'. Appears in the Comparisons cluster. Uses the `COMPARE_VALUE` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "Keys",
+          "path": "Parameters.Keys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "pOverallSuccess",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Keys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Units",
+          "path": "Parameters.Units",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "Overall Probability of Success (decimal fraction)",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Units`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Titles",
+          "path": "Parameters.Titles",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "Overall Probability of Success",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Titles`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "NodeLookup",
+          "path": "Parameters.NodeLookup",
+          "type": "string",
+          "required": false,
+          "default": "Outputs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.NodeLookup`.",
+          "example": "Outputs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "min",
+          "path": "Parameters.min",
+          "type": "integer",
+          "required": false,
+          "default": 0,
+          "allowedValues": [],
+          "description": "Documents `Parameters.min`.",
+          "example": 0,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "max",
+          "path": "Parameters.max",
+          "type": "integer",
+          "required": false,
+          "default": 0,
+          "allowedValues": [],
+          "description": "Documents `Parameters.max`.",
+          "example": 0,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Total",
+          "path": "Parameters.Total",
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Total`.",
+          "example": false,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "COMPARE_VALUE",
+      "cluster": "Comparisons",
+      "visible": true,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": [
+        "pOverallSuccess"
+      ]
+    },
+    {
+      "id": "widget:portfolio-structure:Summary",
+      "name": "Summary",
+      "identifier": "Summary",
+      "description": "Rendered to users as 'Summary'. Appears in the Comparisons cluster. Uses the `ADD_TABLES` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "Key",
+          "path": "Parameters.Key",
+          "type": "string",
+          "required": false,
+          "default": "summaryTable",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Key`.",
+          "example": "summaryTable",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "NodeLookup",
+          "path": "Parameters.NodeLookup",
+          "type": "string",
+          "required": false,
+          "default": "Outputs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.NodeLookup`.",
+          "example": "Outputs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "PnL",
+          "path": "Parameters.PnL",
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "allowedValues": [],
+          "description": "Documents `Parameters.PnL`.",
+          "example": false,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "SpecialAggregationRules",
+          "path": "Parameters.SpecialAggregationRules",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.SpecialAggregationRules`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ColHeader",
+          "path": "Parameters.SpecialAggregationRules[0].ColHeader",
+          "type": "string",
+          "required": false,
+          "default": "Launch Date",
+          "allowedValues": [],
+          "description": "Documents `Parameters.SpecialAggregationRules[0].ColHeader`.",
+          "example": "Launch Date",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "RULE",
+          "path": "Parameters.SpecialAggregationRules[0].RULE",
+          "type": "string",
+          "required": false,
+          "default": "IGNORE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.SpecialAggregationRules[0].RULE`.",
+          "example": "IGNORE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "ColHeader",
+          "path": "Parameters.SpecialAggregationRules[1].ColHeader",
+          "type": "string",
+          "required": false,
+          "default": "Probability of Success",
+          "allowedValues": [],
+          "description": "Documents `Parameters.SpecialAggregationRules[1].ColHeader`.",
+          "example": "Probability of Success",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "RULE",
+          "path": "Parameters.SpecialAggregationRules[1].RULE",
+          "type": "string",
+          "required": false,
+          "default": "IGNORE",
+          "allowedValues": [],
+          "description": "Documents `Parameters.SpecialAggregationRules[1].RULE`.",
+          "example": "IGNORE",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "PrecisionOptions",
+          "path": "Parameters.PrecisionOptions",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 0,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 1,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 2,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.PrecisionOptions`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "DefaultPrecision",
+          "path": "Parameters.DefaultPrecision",
+          "type": "integer",
+          "required": false,
+          "default": 2,
+          "allowedValues": [],
+          "description": "Documents `Parameters.DefaultPrecision`.",
+          "example": 2,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Pnl",
+          "path": "Parameters.Pnl",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Pnl`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "ADD_TABLES",
+      "cluster": "Comparisons",
+      "visible": true,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:portfolio-structure:BaseCaseFinancialReport",
+      "name": "Base Case Financial Report",
+      "identifier": "BaseCaseFinancialReport",
+      "description": "Rendered to users as 'Base Case Financial Report'. Appears in the Roll-Ups cluster. Uses the `ADD_TABLES` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "Key",
+          "path": "Parameters.Key",
+          "type": "string",
+          "required": false,
+          "default": "baseCaseFinancialSummary",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Key`.",
+          "example": "baseCaseFinancialSummary",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "NodeLookup",
+          "path": "Parameters.NodeLookup",
+          "type": "string",
+          "required": false,
+          "default": "Outputs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.NodeLookup`.",
+          "example": "Outputs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "PnL",
+          "path": "Parameters.PnL",
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "allowedValues": [],
+          "description": "Documents `Parameters.PnL`.",
+          "example": false,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "PrecisionOptions",
+          "path": "Parameters.PrecisionOptions",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 0,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 1,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 2,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.PrecisionOptions`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "DefaultPrecision",
+          "path": "Parameters.DefaultPrecision",
+          "type": "integer",
+          "required": false,
+          "default": 2,
+          "allowedValues": [],
+          "description": "Documents `Parameters.DefaultPrecision`.",
+          "example": 2,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Pnl",
+          "path": "Parameters.Pnl",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Pnl`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "ADD_TABLES",
+      "cluster": "Roll-Ups",
+      "visible": true,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:portfolio-structure:Probability-AdjustedFinancialReport",
+      "name": "Probability-Adjusted Financial Report",
+      "identifier": "Probability-AdjustedFinancialReport",
+      "description": "Rendered to users as 'Probability-Adjusted Financial Report'. Appears in the Roll-Ups cluster. Uses the `ADD_TABLES` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "Key",
+          "path": "Parameters.Key",
+          "type": "string",
+          "required": false,
+          "default": "ProbabilityWeightedFinancialSummary",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Key`.",
+          "example": "ProbabilityWeightedFinancialSummary",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "NodeLookup",
+          "path": "Parameters.NodeLookup",
+          "type": "string",
+          "required": false,
+          "default": "Outputs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.NodeLookup`.",
+          "example": "Outputs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "PnL",
+          "path": "Parameters.PnL",
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "allowedValues": [],
+          "description": "Documents `Parameters.PnL`.",
+          "example": false,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "PrecisionOptions",
+          "path": "Parameters.PrecisionOptions",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 0,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 1,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 2,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.PrecisionOptions`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "DefaultPrecision",
+          "path": "Parameters.DefaultPrecision",
+          "type": "integer",
+          "required": false,
+          "default": 2,
+          "allowedValues": [],
+          "description": "Documents `Parameters.DefaultPrecision`.",
+          "example": 2,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Pnl",
+          "path": "Parameters.Pnl",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Pnl`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "ADD_TABLES",
+      "cluster": "Roll-Ups",
+      "visible": true,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:portfolio-structure:ResourcesByYear",
+      "name": "Resources By Year",
+      "identifier": "ResourcesByYear",
+      "description": "Rendered to users as 'Resources By Year'. Appears in the Roll-Ups cluster. Uses the `ADD_TABLES` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "Key",
+          "path": "Parameters.Key",
+          "type": "string",
+          "required": false,
+          "default": "DevResourcesByYear",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Key`.",
+          "example": "DevResourcesByYear",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "NodeLookup",
+          "path": "Parameters.NodeLookup",
+          "type": "string",
+          "required": false,
+          "default": "Outputs",
+          "allowedValues": [],
+          "description": "Documents `Parameters.NodeLookup`.",
+          "example": "Outputs",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "PnL",
+          "path": "Parameters.PnL",
+          "type": "boolean",
+          "required": false,
+          "default": false,
+          "allowedValues": [],
+          "description": "Documents `Parameters.PnL`.",
+          "example": false,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "PrecisionOptions",
+          "path": "Parameters.PrecisionOptions",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 0,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 1,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 2,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.PrecisionOptions`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "DefaultPrecision",
+          "path": "Parameters.DefaultPrecision",
+          "type": "integer",
+          "required": false,
+          "default": 2,
+          "allowedValues": [],
+          "description": "Documents `Parameters.DefaultPrecision`.",
+          "example": 2,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "ADD_TABLES",
+      "cluster": "Roll-Ups",
+      "visible": true,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:portfolio-structure:bubbleChart",
+      "name": "Adjacency Matrix",
+      "identifier": "bubbleChart",
+      "description": "Rendered to users as 'Adjacency Matrix'. Appears in the Optimization cluster. Uses the `BUBBLE_CHART` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "Sets",
+          "path": "Parameters.Sets",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "radialDivider",
+          "path": "Parameters.Sets[0].radialDivider",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 3.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 6.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[0].radialDivider`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "radialLegends",
+          "path": "Parameters.Sets[0].radialLegends",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "Core",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "Adjacent",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "Transformational",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[0].radialLegends`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "x",
+          "path": "Parameters.Sets[0].x",
+          "type": "string",
+          "required": false,
+          "default": "Inputs['technologyCAN']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].x`.",
+          "example": "Inputs['technologyCAN']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "xTitle",
+          "path": "Parameters.Sets[0].xTitle",
+          "type": "string",
+          "required": false,
+          "default": "Technology",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].xTitle`.",
+          "example": "Technology",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "y",
+          "path": "Parameters.Sets[0].y",
+          "type": "string",
+          "required": false,
+          "default": "Inputs['MarketCAN']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].y`.",
+          "example": "Inputs['MarketCAN']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "yTitle",
+          "path": "Parameters.Sets[0].yTitle",
+          "type": "string",
+          "required": false,
+          "default": "Market",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].yTitle`.",
+          "example": "Market",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "bubbleSize",
+          "path": "Parameters.Sets[0].bubbleSize",
+          "type": "string",
+          "required": false,
+          "default": "Outputs['devCostBaseYear']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].bubbleSize`.",
+          "example": "Outputs['devCostBaseYear']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "jitter",
+          "path": "Parameters.Sets[0].jitter",
+          "type": "number",
+          "required": false,
+          "default": 0.33,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].jitter`.",
+          "example": 0.33,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "xticks",
+          "path": "Parameters.Sets[0].xticks",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 3.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 6.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[0].xticks`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "yticks",
+          "path": "Parameters.Sets[0].yticks",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 3.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 6.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[0].yticks`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "xscale",
+          "path": "Parameters.Sets[0].xscale",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 0.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 9.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[0].xscale`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "yscale",
+          "path": "Parameters.Sets[0].yscale",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 0.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 9.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[0].yscale`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "name",
+          "path": "Parameters.Sets[0].name",
+          "type": "string",
+          "required": false,
+          "default": "Development Cost (Base Year)",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].name`.",
+          "example": "Development Cost (Base Year)",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "radialDivider",
+          "path": "Parameters.Sets[1].radialDivider",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 3.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 6.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[1].radialDivider`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "radialLegends",
+          "path": "Parameters.Sets[1].radialLegends",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "Core",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "Adjacent",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "Transformational",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[1].radialLegends`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "x",
+          "path": "Parameters.Sets[1].x",
+          "type": "string",
+          "required": false,
+          "default": "Inputs['technologyCAN']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[1].x`.",
+          "example": "Inputs['technologyCAN']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "xTitle",
+          "path": "Parameters.Sets[1].xTitle",
+          "type": "string",
+          "required": false,
+          "default": "Technology",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[1].xTitle`.",
+          "example": "Technology",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "y",
+          "path": "Parameters.Sets[1].y",
+          "type": "string",
+          "required": false,
+          "default": "Inputs['MarketCAN']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[1].y`.",
+          "example": "Inputs['MarketCAN']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "yTitle",
+          "path": "Parameters.Sets[1].yTitle",
+          "type": "string",
+          "required": false,
+          "default": "Market",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[1].yTitle`.",
+          "example": "Market",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "bubbleSize",
+          "path": "Parameters.Sets[1].bubbleSize",
+          "type": "string",
+          "required": false,
+          "default": "Outputs['devCostBaseYearplus1']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[1].bubbleSize`.",
+          "example": "Outputs['devCostBaseYearplus1']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "jitter",
+          "path": "Parameters.Sets[1].jitter",
+          "type": "number",
+          "required": false,
+          "default": 0.33,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[1].jitter`.",
+          "example": 0.33,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "xticks",
+          "path": "Parameters.Sets[1].xticks",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 3.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 6.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[1].xticks`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "yticks",
+          "path": "Parameters.Sets[1].yticks",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 3.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 6.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[1].yticks`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "xscale",
+          "path": "Parameters.Sets[1].xscale",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 0.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 9.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[1].xscale`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "yscale",
+          "path": "Parameters.Sets[1].yscale",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 0.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 9.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[1].yscale`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "name",
+          "path": "Parameters.Sets[1].name",
+          "type": "string",
+          "required": false,
+          "default": "Development Cost (Base Year + 1)",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[1].name`.",
+          "example": "Development Cost (Base Year + 1)",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "radialDivider",
+          "path": "Parameters.Sets[2].radialDivider",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 3.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 6.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[2].radialDivider`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "radialLegends",
+          "path": "Parameters.Sets[2].radialLegends",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "Core",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "Adjacent",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "Transformational",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[2].radialLegends`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "x",
+          "path": "Parameters.Sets[2].x",
+          "type": "string",
+          "required": false,
+          "default": "Inputs['technologyCAN']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[2].x`.",
+          "example": "Inputs['technologyCAN']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "xTitle",
+          "path": "Parameters.Sets[2].xTitle",
+          "type": "string",
+          "required": false,
+          "default": "Technology",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[2].xTitle`.",
+          "example": "Technology",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "y",
+          "path": "Parameters.Sets[2].y",
+          "type": "string",
+          "required": false,
+          "default": "Inputs['MarketCAN']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[2].y`.",
+          "example": "Inputs['MarketCAN']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "yTitle",
+          "path": "Parameters.Sets[2].yTitle",
+          "type": "string",
+          "required": false,
+          "default": "Market",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[2].yTitle`.",
+          "example": "Market",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "bubbleSize",
+          "path": "Parameters.Sets[2].bubbleSize",
+          "type": "string",
+          "required": false,
+          "default": "Outputs['deveCostBaseYearplus2']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[2].bubbleSize`.",
+          "example": "Outputs['deveCostBaseYearplus2']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "jitter",
+          "path": "Parameters.Sets[2].jitter",
+          "type": "number",
+          "required": false,
+          "default": 0.33,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[2].jitter`.",
+          "example": 0.33,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "xticks",
+          "path": "Parameters.Sets[2].xticks",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 3.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 6.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[2].xticks`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "yticks",
+          "path": "Parameters.Sets[2].yticks",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 3.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 6.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[2].yticks`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "xscale",
+          "path": "Parameters.Sets[2].xscale",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 0.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 9.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[2].xscale`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "yscale",
+          "path": "Parameters.Sets[2].yscale",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": 0.5,
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": 9.5,
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.Sets[2].yscale`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "name",
+          "path": "Parameters.Sets[2].name",
+          "type": "string",
+          "required": false,
+          "default": "Development Cost (Base Year + 2)",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[2].name`.",
+          "example": "Development Cost (Base Year + 2)",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "BUBBLE_CHART",
+      "cluster": "Optimization",
+      "visible": null,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:portfolio-structure:InnovationScreen",
+      "name": "Innovation Screen",
+      "identifier": "InnovationScreen",
+      "description": "Rendered to users as 'Innovation Screen'. Appears in the Optimization cluster. Uses the `INNOVATION_SCREEN` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "Sets",
+          "path": "Parameters.Sets",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "x",
+          "path": "Parameters.Sets[0].x",
+          "type": "string",
+          "required": false,
+          "default": "Outputs['npvOperatingProfit']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].x`.",
+          "example": "Outputs['npvOperatingProfit']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "xTitle",
+          "path": "Parameters.Sets[0].xTitle",
+          "type": "string",
+          "required": false,
+          "default": "NPV Operating Profit (million dollars)",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].xTitle`.",
+          "example": "NPV Operating Profit (million dollars)",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "y",
+          "path": "Parameters.Sets[0].y",
+          "type": "string",
+          "required": false,
+          "default": "Outputs['pOverallSuccess']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].y`.",
+          "example": "Outputs['pOverallSuccess']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "yTitle",
+          "path": "Parameters.Sets[0].yTitle",
+          "type": "string",
+          "required": false,
+          "default": "Overall Probability of Succes (decimal fraction)",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].yTitle`.",
+          "example": "Overall Probability of Succes (decimal fraction)",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "VerticalCutoff",
+          "path": "Parameters.Sets[0].VerticalCutoff",
+          "type": "integer",
+          "required": false,
+          "default": 50,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].VerticalCutoff`.",
+          "example": 50,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "name",
+          "path": "Parameters.Sets[0].name",
+          "type": "string",
+          "required": false,
+          "default": "Innovation Screen1",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].name`.",
+          "example": "Innovation Screen1",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "INNOVATION_SCREEN",
+      "cluster": "Optimization",
+      "visible": true,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:portfolio-structure:CFOChart",
+      "name": "CFO Chart",
+      "identifier": "CFOChart",
+      "description": "Rendered to users as 'CFO Chart'. Appears in the Optimization cluster. Uses the `CFO_CHART` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "Sets",
+          "path": "Parameters.Sets",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "AverageCost",
+          "path": "Parameters.Sets[0].AverageCost",
+          "type": "string",
+          "required": false,
+          "default": "Outputs['expectedProjectCost']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].AverageCost`.",
+          "example": "Outputs['expectedProjectCost']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "xTitle",
+          "path": "Parameters.Sets[0].xTitle",
+          "type": "string",
+          "required": false,
+          "default": "Expected Development Costs (million dollars)",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].xTitle`.",
+          "example": "Expected Development Costs (million dollars)",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "AverageValueMinusCost",
+          "path": "Parameters.Sets[0].AverageValueMinusCost",
+          "type": "string",
+          "required": false,
+          "default": "Outputs['expectedProjectValue']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].AverageValueMinusCost`.",
+          "example": "Outputs['expectedProjectValue']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "yTitle",
+          "path": "Parameters.Sets[0].yTitle",
+          "type": "string",
+          "required": false,
+          "default": "Expected Value (million dollars)",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].yTitle`.",
+          "example": "Expected Value (million dollars)",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "name",
+          "path": "Parameters.Sets[0].name",
+          "type": "string",
+          "required": false,
+          "default": "CFOChart1",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].name`.",
+          "example": "CFOChart1",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "CFO_CHART",
+      "cluster": "Optimization",
+      "visible": true,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:portfolio-structure:RevenueGoalAnalysis",
+      "name": "Revenue Goal Analysis",
+      "identifier": "RevenueGoalAnalysis",
+      "description": "Rendered to users as 'Revenue Goal Analysis'. Appears in the Optimization cluster. Uses the `GOAL_ANALYSIS` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "Source",
+          "path": "Parameters.Source",
+          "type": "string",
+          "required": false,
+          "default": "GrossMargin_RevenueFullDistribution",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Source`.",
+          "example": "GrossMargin_RevenueFullDistribution",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Representation",
+          "path": "Parameters.Representation",
+          "type": "string",
+          "required": false,
+          "default": "Curve",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Representation`.",
+          "example": "Curve",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "RollupKeys",
+          "path": "Parameters.RollupKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "grossMarginBaseYearPlus5",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus10",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus3",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus5",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus10",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.RollupKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "MVSType",
+          "path": "Parameters.MVSType",
+          "type": "string",
+          "required": false,
+          "default": "MVSFromFittedPoints",
+          "allowedValues": [],
+          "description": "Documents `Parameters.MVSType`.",
+          "example": "MVSFromFittedPoints",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "GOAL_ANALYSIS",
+      "cluster": "Optimization",
+      "visible": true,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": [
+        "grossMarginBaseYearPlus10",
+        "grossMarginBaseYearPlus5",
+        "grossRevenueBaseYearPlus10",
+        "grossRevenueBaseYearPlus3",
+        "grossRevenueBaseYearPlus5"
+      ]
+    },
+    {
+      "id": "widget:portfolio-structure:SwingvsValue",
+      "name": "Swing vs Median NPV",
+      "identifier": "SwingvsValue",
+      "description": "Rendered to users as 'Swing vs Median NPV'. Appears in the Analysis cluster. Uses the `SCATTER_PLOT` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "Sets",
+          "path": "Parameters.Sets",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "x",
+          "path": "Parameters.Sets[0].x",
+          "type": "string",
+          "required": false,
+          "default": "Outputs['medianNPV']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].x`.",
+          "example": "Outputs['medianNPV']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "y",
+          "path": "Parameters.Sets[0].y",
+          "type": "string",
+          "required": false,
+          "default": "Outputs['swing']",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].y`.",
+          "example": "Outputs['swing']",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "xTitle",
+          "path": "Parameters.Sets[0].xTitle",
+          "type": "string",
+          "required": false,
+          "default": "Median NPV (million dollars)",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].xTitle`.",
+          "example": "Median NPV (million dollars)",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "yTitle",
+          "path": "Parameters.Sets[0].yTitle",
+          "type": "string",
+          "required": false,
+          "default": "Swing of NPV Given Success (million dollars)",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].yTitle`.",
+          "example": "Swing of NPV Given Success (million dollars)",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "name",
+          "path": "Parameters.Sets[0].name",
+          "type": "string",
+          "required": false,
+          "default": "Swing vs Value",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Sets[0].name`.",
+          "example": "Swing vs Value",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "SameScale",
+          "path": "Parameters.SameScale",
+          "type": "boolean",
+          "required": false,
+          "default": true,
+          "allowedValues": [],
+          "description": "Documents `Parameters.SameScale`.",
+          "example": true,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "SCATTER_PLOT",
+      "cluster": "Analysis",
+      "visible": true,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": []
+    },
+    {
+      "id": "widget:portfolio-structure:NPVFullDistribution",
+      "name": "NPV Full Distribution",
+      "identifier": "NPVFullDistribution",
+      "description": "Rendered to users as 'NPV Full Distribution'. Appears in the Analysis cluster. Uses the `PORTFOLIO_UNCERTAINTY` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "Source",
+          "path": "Parameters.Source",
+          "type": "string",
+          "required": false,
+          "default": "NPVFullDistribution",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Source`.",
+          "example": "NPVFullDistribution",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "MVSType",
+          "path": "Parameters.MVSType",
+          "type": "string",
+          "required": false,
+          "default": "MVSFromFittedPoints",
+          "allowedValues": [],
+          "description": "Documents `Parameters.MVSType`.",
+          "example": "MVSFromFittedPoints",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "RollupKeys",
+          "path": "Parameters.RollupKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "npvOperatingProfit",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.RollupKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "PortfolioUncExplanation",
+          "path": "Parameters.PortfolioUncExplanation",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.PortfolioUncExplanation`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Representation",
+          "path": "Parameters.Representation",
+          "type": "string",
+          "required": false,
+          "default": "Curve",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Representation`.",
+          "example": "Curve",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "PORTFOLIO_UNCERTAINTY",
+      "cluster": "Analysis",
+      "visible": true,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": [
+        "npvOperatingProfit"
+      ]
+    },
+    {
+      "id": "widget:portfolio-structure:GrossMargin_RevenueFullDistribution",
+      "name": "Gross Margin/Revenue Full Distribution",
+      "identifier": "GrossMargin_RevenueFullDistribution",
+      "description": "Rendered to users as 'Gross Margin/Revenue Full Distribution'. Appears in the Analysis cluster. Uses the `PORTFOLIO_UNCERTAINTY` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "Source",
+          "path": "Parameters.Source",
+          "type": "string",
+          "required": false,
+          "default": "GrossMargin_RevenueFullDistribution",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Source`.",
+          "example": "GrossMargin_RevenueFullDistribution",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "MVSType",
+          "path": "Parameters.MVSType",
+          "type": "string",
+          "required": false,
+          "default": "MVSFromFittedPoints",
+          "allowedValues": [],
+          "description": "Documents `Parameters.MVSType`.",
+          "example": "MVSFromFittedPoints",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "RollupKeys",
+          "path": "Parameters.RollupKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "grossMarginBaseYearPlus5",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus10",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossMarginBaseYearPlus3",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus3",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus5",
+              "label": null,
+              "meaning": null
+            },
+            {
+              "value": "grossRevenueBaseYearPlus10",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.RollupKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "PortfolioUncExplanation",
+          "path": "Parameters.PortfolioUncExplanation",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.PortfolioUncExplanation`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Representation",
+          "path": "Parameters.Representation",
+          "type": "string",
+          "required": false,
+          "default": "Curve",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Representation`.",
+          "example": "Curve",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "PORTFOLIO_UNCERTAINTY",
+      "cluster": "Analysis",
+      "visible": true,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": [
+        "grossMarginBaseYearPlus10",
+        "grossMarginBaseYearPlus3",
+        "grossMarginBaseYearPlus5",
+        "grossRevenueBaseYearPlus10",
+        "grossRevenueBaseYearPlus3",
+        "grossRevenueBaseYearPlus5"
+      ]
+    },
+    {
+      "id": "widget:portfolio-structure:NPVFullDistributionGivenSuccess",
+      "name": "NPV Full Distribution Given Success",
+      "identifier": "NPVFullDistributionGivenSuccess",
+      "description": "Rendered to users as 'NPV Full Distribution Given Success'. Uses the `PORTFOLIO_UNCERTAINTY` command.",
+      "layer": "portfolio-structure",
+      "fields": [
+        {
+          "name": "Source",
+          "path": "Parameters.Source",
+          "type": "string",
+          "required": false,
+          "default": "NPVFullDistributionGivenSuccess",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Source`.",
+          "example": "NPVFullDistributionGivenSuccess",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "MVSType",
+          "path": "Parameters.MVSType",
+          "type": "string",
+          "required": false,
+          "default": "MVSFromFittedPoints",
+          "allowedValues": [],
+          "description": "Documents `Parameters.MVSType`.",
+          "example": "MVSFromFittedPoints",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "RollupKeys",
+          "path": "Parameters.RollupKeys",
+          "type": "array",
+          "required": false,
+          "default": null,
+          "allowedValues": [
+            {
+              "value": "npvOperatingProfit",
+              "label": null,
+              "meaning": null
+            }
+          ],
+          "description": "Documents `Parameters.RollupKeys`.",
+          "example": null,
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "PortfolioUncExplanation",
+          "path": "Parameters.PortfolioUncExplanation",
+          "type": "string",
+          "required": false,
+          "default": "",
+          "allowedValues": [],
+          "description": "Documents `Parameters.PortfolioUncExplanation`.",
+          "example": "",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        },
+        {
+          "name": "Representation",
+          "path": "Parameters.Representation",
+          "type": "string",
+          "required": false,
+          "default": "Curve",
+          "allowedValues": [],
+          "description": "Documents `Parameters.Representation`.",
+          "example": "Curve",
+          "notes": "Auto-generated from the current documentation source.",
+          "introducedIn": "v1",
+          "status": "stable"
+        }
+      ],
+      "command": "PORTFOLIO_UNCERTAINTY",
+      "cluster": null,
+      "visible": true,
+      "sourcePath": "relavent-data/portfolio-structure-docs.json#widgets",
+      "relatedKeys": [
+        "npvOperatingProfit"
+      ]
+    }
+  ]
+}

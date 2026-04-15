@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+.codex
+.codex/
+.tools/
+
+labs-site/node_modules/
+labs-site/.next/
+labs-site/out/
+labs-site/build/
+labs-site/coverage/
+
+*.log
+__pycache__/
+*.pyc
